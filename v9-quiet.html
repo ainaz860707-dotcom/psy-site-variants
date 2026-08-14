@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Имя Фамилия] — психолог, [город] · вариант 9</title>
+<meta name="description" content="[Имя Фамилия] — психолог, [город]. Приём лично и онлайн. Демонстрационная страница: все факты о специалисте — плейсхолдеры.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"[Имя Фамилия] — психолог","areaServed":"[город]","telephone":"[телефон]","priceRange":"[цена]"}
+</script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  :root {
+    --milk: #F7F8F9;
+    --core: #FFFFFF;
+    --ink: #14171A;
+    --silver: #C9CFD4;
+    --moss: #4F6B5E;
+    --dim: #6E767D;
+    --hair: rgba(20, 23, 26, .10);
+    --shadow: 0 34px 64px -38px rgba(20, 23, 26, .45);
+    --shadow-lift: 0 46px 80px -40px rgba(20, 23, 26, .5);
+    --radius: 28px;
+    --ease: cubic-bezier(.22, .61, .36, 1);
+    --dur: .9s;
+    --gap: 120px;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--milk);
+    color: var(--ink);
+    font: 400 18px/1.72 'Manrope', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(120% 60% at 50% -10%, rgba(255, 255, 255, .95), transparent 62%),
+      radial-gradient(90% 50% at 50% 108%, rgba(79, 107, 94, .10), transparent 70%);
+  }
+  img, svg { display: block; max-width: 100%; }
+  h1, h2, h3 { font-family: 'Golos Text', system-ui, sans-serif; font-weight: 700; letter-spacing: -.025em; margin: 0 0 18px; line-height: 1.06; }
+  h1 { font-size: clamp(38px, 5vw, 68px); }
+  h2 { font-size: clamp(30px, 4.2vw, 54px); }
+  h3 { font-size: 21px; font-weight: 600; letter-spacing: -.01em; }
+  p { margin: 0 0 16px; }
+  a { color: inherit; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 40px; position: relative; z-index: 2; }
+  .lead { color: var(--dim); max-width: 56ch; font-size: 19px; }
+  .eyebrow {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--moss);
+    background: var(--core);
+    border-radius: 999px;
+    padding: 9px 18px;
+    box-shadow: 0 10px 24px -18px rgba(20, 23, 26, .6);
+  }
+  section { padding: var(--gap) 0; position: relative; z-index: 2; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    font: 600 15px/1 'Manrope', sans-serif;
+    letter-spacing: .02em;
+    text-decoration: none;
+    cursor: pointer;
+    border: 0;
+    background: var(--ink);
+    color: var(--milk);
+    border-radius: 999px;
+    padding: 15px 15px 15px 28px;
+    transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease), background var(--dur) var(--ease);
+    box-shadow: 0 18px 38px -26px rgba(20, 23, 26, .9);
+  }
+  .btn i {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    background: var(--milk);
+    color: var(--ink);
+    font-style: normal;
+    transition: transform var(--dur) var(--ease);
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-lift); background: var(--moss); }
+  .btn:hover i { transform: translateX(3px); }
+  .btn.quiet { background: var(--core); color: var(--ink); box-shadow: inset 0 0 0 1px var(--hair); }
+  .btn.quiet i { background: var(--moss); color: var(--core); }
+
+  .shell {
+    background: var(--milk);
+    border-radius: var(--radius);
+    box-shadow: inset 0 0 0 1px var(--hair), var(--shadow);
+    padding: 14px;
+  }
+  .shell .in {
+    background: var(--core);
+    border-radius: calc(var(--radius) - 12px);
+    padding: 32px 30px;
+    height: 100%;
+  }
+
+  .progress {
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: 2px;
+    background: var(--moss);
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    z-index: 60;
+  }
+
+  header { position: fixed; inset: 0 0 auto 0; z-index: 50; backdrop-filter: blur(14px); background: rgba(247, 248, 249, .72); }
+  header .in { display: flex; align-items: center; gap: 26px; padding: 18px 40px; max-width: 1180px; margin: 0 auto; }
+  header .brand { font-family: 'Golos Text', sans-serif; font-weight: 700; letter-spacing: -.02em; }
+  header nav { margin-left: auto; display: flex; gap: 22px; }
+  header nav a { text-decoration: none; font-size: 15px; color: var(--dim); transition: color .4s var(--ease); }
+  header nav a:hover { color: var(--ink); }
+
+  .hero { padding-top: 190px; padding-bottom: 90px; }
+  .hero .grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 70px; align-items: center; }
+  .hero h1 { margin: 26px 0 24px; }
+  .hero .actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 34px; }
+  .hero .meta { display: grid; gap: 14px; }
+  .hero .meta div { display: flex; justify-content: space-between; gap: 20px; border-bottom: 1px solid var(--hair); padding-bottom: 12px; font-size: 16px; }
+  .hero .meta span { color: var(--dim); }
+
+  .scrub { position: relative; }
+  .js .scrub { height: 620vh; }
+  .stage { padding: 60px 40px; max-width: 1180px; margin: 0 auto; }
+  .js .stage { position: sticky; top: 0; height: 100vh; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 40px; max-width: 1180px; margin: 0 auto; padding: 0 40px; }
+  .scene { position: relative; aspect-ratio: 1; width: 100%; max-width: 520px; justify-self: center; }
+  .scene .frame + .frame { margin-top: 18px; }
+  .js .scene .frame { position: absolute; inset: 0; opacity: 0; margin: 0; }
+  .js .scene .frame:first-child { opacity: 1; }
+  .scene svg { width: 100%; height: 100%; }
+  .scene path, .scene circle, .scene line { vector-effect: non-scaling-stroke; }
+  .chapters { position: relative; }
+  .chap + .chap { margin-top: 30px; }
+  .js .chapters { min-height: 320px; padding-bottom: 56px; }
+  .js .chap { position: absolute; inset: auto 0 auto 0; opacity: 0; margin: 0; }
+  .js .chap:first-child { opacity: 1; }
+  .chap .num { font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--moss); }
+  .chap h2 { margin: 14px 0 12px; font-size: clamp(28px, 3.6vw, 46px); }
+  .chap p { color: var(--dim); max-width: 42ch; margin: 0; }
+  .ticks { display: flex; gap: 8px; margin-top: 34px; }
+  .js .ticks { position: absolute; left: 0; bottom: 0; margin: 0; }
+  .ticks b { width: 34px; height: 3px; border-radius: 999px; background: var(--silver); }
+
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 54px; }
+  .steps .n { font-family: 'Golos Text', sans-serif; font-size: 40px; font-weight: 700; color: var(--silver); letter-spacing: -.03em; }
+  .steps p { color: var(--dim); font-size: 16px; margin: 10px 0 0; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 54px; }
+  .cards .shell { transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease); }
+  .cards .shell:hover { transform: translateY(-6px); box-shadow: inset 0 0 0 1px var(--hair), var(--shadow-lift); }
+  .cards .price { font-family: 'Golos Text', sans-serif; font-size: 30px; font-weight: 700; letter-spacing: -.03em; margin-top: 18px; }
+  .cards ul { margin: 16px 0 0; padding-left: 18px; color: var(--dim); font-size: 16px; }
+  .cards li { margin-bottom: 8px; }
+
+  .faq { max-width: 820px; }
+  .faq details { border-bottom: 1px solid var(--hair); padding: 22px 0; }
+  .faq summary { cursor: pointer; font-family: 'Golos Text', sans-serif; font-weight: 600; font-size: 19px; list-style: none; display: flex; justify-content: space-between; gap: 20px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: '+'; color: var(--moss); font-size: 24px; line-height: 1; transition: transform .5s var(--ease); }
+  .faq details[open] summary::after { transform: rotate(45deg); }
+  .faq p { color: var(--dim); margin: 14px 0 0; max-width: 62ch; }
+
+  .book .shell { max-width: 720px; margin: 46px auto 0; }
+  .book form { display: grid; gap: 14px; }
+  .book label { font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+  .book input, .book textarea, .book select {
+    font: 400 17px/1.5 'Manrope', sans-serif;
+    color: var(--ink);
+    background: var(--milk);
+    border: 0;
+    border-radius: 16px;
+    padding: 15px 18px;
+    width: 100%;
+    box-shadow: inset 0 0 0 1px var(--hair);
+    transition: box-shadow .5s var(--ease);
+  }
+  .book input:focus, .book textarea:focus, .book select:focus { outline: 0; box-shadow: inset 0 0 0 2px var(--moss); }
+  .book .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .book .note { font-size: 14px; color: var(--dim); margin: 0; }
+
+  footer { padding: 70px 0 56px; border-top: 1px solid var(--hair); position: relative; z-index: 2; }
+  footer .grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 30px; }
+  footer a { color: var(--dim); text-decoration: none; display: block; margin-bottom: 8px; }
+  footer a:hover { color: var(--ink); }
+  .disclaimer { margin-top: 40px; font-size: 14px; color: var(--dim); }
+
+  @supports (animation-timeline: view()) {
+    .js .progress { animation: bar linear both; animation-timeline: scroll(root); }
+    .js .scrub { view-timeline: --scene block; }
+    .js .scene .frame, .js .chap {
+      animation: hold linear both;
+      animation-timeline: --scene;
+      opacity: 0;
+    }
+    .js .scene .frame:nth-child(1), .js .chap:nth-child(1) { animation-range: contain 0% contain 21%; }
+    .js .scene .frame:nth-child(2), .js .chap:nth-child(2) { animation-range: contain 20% contain 41%; }
+    .js .scene .frame:nth-child(3), .js .chap:nth-child(3) { animation-range: contain 40% contain 61%; }
+    .js .scene .frame:nth-child(4), .js .chap:nth-child(4) { animation-range: contain 60% contain 81%; }
+    .js .scene .frame:nth-child(5), .js .chap:nth-child(5) { animation-range: contain 80% contain 100%; }
+    .js .ticks b { animation: tick linear both; animation-timeline: --scene; }
+    .js .ticks b:nth-child(1) { animation-range: contain 0% contain 21%; }
+    .js .ticks b:nth-child(2) { animation-range: contain 20% contain 41%; }
+    .js .ticks b:nth-child(3) { animation-range: contain 40% contain 61%; }
+    .js .ticks b:nth-child(4) { animation-range: contain 60% contain 81%; }
+    .js .ticks b:nth-child(5) { animation-range: contain 80% contain 100%; }
+    .js .scene { animation: drift linear both; animation-timeline: --scene; animation-range: contain 0% contain 100%; }
+  }
+
+  @keyframes bar { to { transform: scaleX(1); } }
+  @keyframes hold {
+    0% { opacity: 0; transform: translateY(18px); }
+    11%, 89% { opacity: 1; transform: none; }
+    100% { opacity: 0; transform: translateY(-18px); }
+  }
+  @keyframes tick { 0% { background: var(--silver); } 11%, 89% { background: var(--moss); } 100% { background: var(--silver); } }
+  @keyframes drift { from { transform: translateY(22px) scale(.97); } to { transform: translateY(-22px) scale(1.03); } }
+  @keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+
+  .js .hero .up { animation: rise 1.1s var(--ease) both; }
+  .js .hero .up:nth-child(2) { animation-delay: .1s; }
+  .js .hero .up:nth-child(3) { animation-delay: .2s; }
+  .js .hero .up:nth-child(4) { animation-delay: .3s; }
+  .js .rv { opacity: 0; transform: translateY(26px); transition: opacity 1s var(--ease), transform 1s var(--ease); transition-delay: calc(var(--i, 0) * 90ms); }
+  .js .rv.is-in { opacity: 1; transform: none; }
+
+  @media (max-width: 900px) {
+    .wrap { padding: 0 22px; }
+    :root { --gap: 78px; }
+    .hero { padding-top: 150px; }
+    .hero .grid, .steps, .cards, .book .row, footer .grid { grid-template-columns: 1fr; }
+    .js .stage { grid-template-columns: 1fr; padding: 86px 22px 34px; align-content: start; gap: 18px; }
+    .stage { padding: 40px 22px; }
+    .scene { max-width: 260px; }
+    .js .chapters { min-height: 230px; padding-bottom: 44px; }
+    .js .scrub { height: 520vh; }
+    header nav { display: none; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .js .scrub { height: auto; }
+    .js .stage { position: static; height: auto; display: block; }
+    .js .scene { margin: 0 auto 34px; animation: none; }
+    .js .scene .frame { position: static; opacity: 1; animation: none; }
+    .js .scene .frame + .frame { display: none; }
+    .js .chapters { position: static; min-height: 0; }
+    .js .chap { position: static; opacity: 1; animation: none; margin-bottom: 34px; }
+    .ticks { display: none; }
+    .progress, .js .hero .up, .js .rv { animation: none; transition: none; opacity: 1; transform: none; }
+  }
+
+  @media print {
+    .js .scrub { height: auto; }
+    .js .stage { position: static; height: auto; display: block; }
+    .js .scene { animation: none; }
+    .js .scene .frame { position: static; opacity: 1; animation: none; }
+    .js .scene .frame + .frame { display: none; }
+    .js .chapters { position: static; min-height: 0; }
+    .js .chap { position: static; opacity: 1; animation: none; margin-bottom: 24px; }
+    header, .progress, .ticks, .btn { display: none; }
+    .js .rv, .js .hero .up { opacity: 1; transform: none; animation: none; }
+    body::before { display: none; }
+  }
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+
+<div class="progress"></div>
+
+<header>
+  <div class="in">
+    <span class="brand">[Имя Фамилия]</span>
+    <nav>
+      <a href="#process">Как проходит</a>
+      <a href="#formats">Форматы</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#book">Записаться</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <span class="eyebrow up">Психолог · [город]</span>
+          <h1 class="up">Разговор, после которого становится тише</h1>
+          <p class="lead up">Приём в [город]: лично и онлайн. Запросы, с которыми работаю, — [перечень запросов].</p>
+          <div class="actions up">
+            <a class="btn" href="#book">Записаться на встречу <i>→</i></a>
+            <a class="btn quiet" href="#process">Как проходит <i>↓</i></a>
+          </div>
+        </div>
+        <div class="meta up">
+          <div><span>Метод</span> [метод]</div>
+          <div><span>Опыт</span> [стаж]</div>
+          <div><span>Встреча</span> [длительность]</div>
+          <div><span>Формат</span> лично и онлайн</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="scrub" id="process">
+    <div class="stage">
+      <div class="scene">
+        <div class="frame">
+          <svg viewBox="0 0 400 400" fill="none" stroke="#14171A" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <path d="M175 150c-40 8-58 44-40 74s70 34 96 12 30-70 4-92-72-16-92 12-14 76 16 96 78 12 100-20 16-78-14-98" opacity=".55"/>
+            <path d="M186 138c-32 14-42 52-20 78s66 26 88 2 20-66-6-84-66-10-84 18-10 66 18 84" opacity=".45"/>
+            <path d="M198 162c-22 6-32 32-20 50s42 20 56 4 12-42-8-54-46-2-56 22" opacity=".7"/>
+            <path d="M204 176c-14 2-22 18-14 30s28 12 36 2 6-26-6-32" opacity=".9"/>
+            <circle cx="200" cy="200" r="128" stroke="#C9CFD4" stroke-dasharray="2 10" opacity=".8"/>
+          </svg>
+        </div>
+        <div class="frame">
+          <svg viewBox="0 0 400 400" fill="none" stroke="#14171A" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <path d="M180 158c-32 12-44 48-24 76s64 32 88 10 26-66 0-86-66-14-84 14-10 70 20 88" opacity=".5"/>
+            <path d="M196 172c-20 8-28 34-14 50s40 16 52-2 8-42-12-52" opacity=".75"/>
+            <path d="M244 214c26 10 44 30 52 58" stroke="#4F6B5E" stroke-width="2"/>
+            <circle cx="300" cy="286" r="6" fill="#4F6B5E" stroke="none"/>
+            <circle cx="200" cy="200" r="128" stroke="#C9CFD4" stroke-dasharray="2 10" opacity=".8"/>
+          </svg>
+        </div>
+        <div class="frame">
+          <svg viewBox="0 0 400 400" fill="none" stroke="#14171A" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <path d="M96 264c34-16 42-58 20-84s-8-62 26-70 62 18 60 52-26 46-4 72 66 22 96 2" stroke-width="2"/>
+            <circle cx="140" cy="228" r="7" fill="#4F6B5E" stroke="none"/>
+            <circle cx="152" cy="128" r="7" fill="#4F6B5E" stroke="none"/>
+            <circle cx="216" cy="242" r="7" fill="#4F6B5E" stroke="none"/>
+            <circle cx="200" cy="200" r="128" stroke="#C9CFD4" stroke-dasharray="2 10" opacity=".8"/>
+          </svg>
+        </div>
+        <div class="frame">
+          <svg viewBox="0 0 400 400" fill="none" stroke="#14171A" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <path d="M72 232c40-52 76-52 116 0s76 52 116 0" stroke-width="2"/>
+            <path d="M72 268c40-52 76-52 116 0s76 52 116 0" stroke="#C9CFD4" stroke-width="2"/>
+            <path d="M72 196c40-52 76-52 116 0s76 52 116 0" stroke="#C9CFD4" stroke-width="2"/>
+            <circle cx="188" cy="232" r="7" fill="#4F6B5E" stroke="none"/>
+            <circle cx="200" cy="200" r="128" stroke="#C9CFD4" stroke-dasharray="2 10" opacity=".8"/>
+          </svg>
+        </div>
+        <div class="frame">
+          <svg viewBox="0 0 400 400" fill="none" stroke="#14171A" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <path d="M200 96a104 104 0 1 1-73.5 30.5" stroke-width="2"/>
+            <circle cx="126" cy="127" r="8" fill="#4F6B5E" stroke="none"/>
+            <circle cx="200" cy="200" r="46" stroke="#C9CFD4"/>
+            <circle cx="200" cy="200" r="128" stroke="#C9CFD4" stroke-dasharray="2 10" opacity=".8"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="chapters">
+        <article class="chap">
+          <span class="num">Глава I</span>
+          <h2>Сжато</h2>
+          <p>Мысли идут по кругу и возвращаются к одному и тому же. Сил хватает на то, чтобы дотянуть до вечера.</p>
+        </article>
+        <article class="chap">
+          <span class="num">Глава II</span>
+          <h2>Первое слово</h2>
+          <p>На первой встрече вы рассказываете так, как получается. Ничего доказывать и ни к чему готовиться не нужно.</p>
+        </article>
+        <article class="chap">
+          <span class="num">Глава III</span>
+          <h2>Разбор</h2>
+          <p>Смотрим, где повторяется один и тот же круг и что его держит. Метод работы — [метод].</p>
+        </article>
+        <article class="chap">
+          <span class="num">Глава IV</span>
+          <h2>Опора</h2>
+          <p>Появляются приёмы, которые работают не в кабинете, а в обычной неделе. Их вы проверяете между встречами.</p>
+        </article>
+        <article class="chap">
+          <span class="num">Глава V</span>
+          <h2>Свой ритм</h2>
+          <p>Встречи становятся реже. Когда закончить — решаете вы, а не расписание.</p>
+        </article>
+        <div class="ticks"><b></b><b></b><b></b><b></b><b></b></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="formats">
+    <div class="wrap">
+      <span class="eyebrow rv">Форматы</span>
+      <h2 class="rv" style="--i:1">Как можно работать</h2>
+      <p class="lead rv" style="--i:2">Стоимость и длительность — плейсхолдеры: их подставляет специалист.</p>
+      <div class="cards">
+        <div class="shell rv" style="--i:1"><div class="in">
+          <h3>Личная встреча</h3>
+          <p class="price">[цена]</p>
+          <ul><li>[адрес], [город]</li><li>Длительность [длительность]</li><li>Запись на [день недели]</li></ul>
+        </div></div>
+        <div class="shell rv" style="--i:2"><div class="in">
+          <h3>Онлайн</h3>
+          <p class="price">[цена]</p>
+          <ul><li>Видеосвязь [платформа]</li><li>Длительность [длительность]</li><li>Часовой пояс [пояс]</li></ul>
+        </div></div>
+        <div class="shell rv" style="--i:3"><div class="in">
+          <h3>Пара</h3>
+          <p class="price">[цена]</p>
+          <ul><li>Лично или онлайн</li><li>Длительность [длительность]</li><li>Формат [описание]</li></ul>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow rv">Первый шаг</span>
+      <h2 class="rv" style="--i:1">Что происходит после заявки</h2>
+      <div class="steps">
+        <div class="rv" style="--i:1"><div class="n">01</div><h3>Ответ</h3><p>Пишу в течение [срок] и уточняю запрос парой вопросов.</p></div>
+        <div class="rv" style="--i:2"><div class="n">02</div><h3>Время</h3><p>Подбираем окно из свободных: [часы работы].</p></div>
+        <div class="rv" style="--i:3"><div class="n">03</div><h3>Встреча</h3><p>Первая встреча — знакомство и запрос. Длительность [длительность].</p></div>
+        <div class="rv" style="--i:4"><div class="n">04</div><h3>Решение</h3><p>Дальше вы решаете, продолжать ли и в каком ритме.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap faq">
+      <span class="eyebrow rv">Вопросы</span>
+      <h2 class="rv" style="--i:1">Что спрашивают до первой встречи?</h2>
+      <details class="rv" style="--i:2"><summary>Сколько встреч обычно нужно?</summary><p>Зависит от запроса. Ориентир по вашей практике — [количество встреч].</p></details>
+      <details class="rv" style="--i:3"><summary>Онлайн работает так же, как лично?</summary><p>[Ответ специалиста].</p></details>
+      <details class="rv" style="--i:4"><summary>Что если станет тяжело говорить?</summary><p>[Ответ специалиста].</p></details>
+      <details class="rv" style="--i:5"><summary>Как соблюдается конфиденциальность?</summary><p>[Ответ специалиста].</p></details>
+    </div>
+  </section>
+
+  <section id="book" class="book">
+    <div class="wrap">
+      <span class="eyebrow rv">Запись</span>
+      <h2 class="rv" style="--i:1">Написать о запросе</h2>
+      <div class="shell rv" style="--i:2"><div class="in">
+        <form>
+          <div class="row">
+            <div><label for="name">Как к вам обращаться</label><input id="name" name="name" type="text" placeholder="Имя"></div>
+            <div><label for="contact">Связь</label><input id="contact" name="contact" type="text" placeholder="Телефон или почта"></div>
+          </div>
+          <div>
+            <label for="format">Формат</label>
+            <select id="format" name="format"><option>Личная встреча</option><option>Онлайн</option><option>Пара</option></select>
+          </div>
+          <div><label for="about">Коротко о запросе</label><textarea id="about" name="about" rows="4" placeholder="Пара строк — этого достаточно"></textarea></div>
+          <button class="btn" type="button">Отправить заявку <i>→</i></button>
+          <p class="note">Форма демонстрационная и никуда не отправляет. Контакты специалиста — [телефон], [почта].</p>
+        </form>
+      </div></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p><strong>[Имя Фамилия]</strong> — психолог, [город]</p>
+        <p class="lead">[адрес] · [часы работы]</p>
+      </div>
+      <div>
+        <a href="#process">Как проходит</a>
+        <a href="#formats">Форматы</a>
+        <a href="#faq">Вопросы</a>
+      </div>
+      <div>
+        <a href="tel:">[телефон]</a>
+        <a href="mailto:">[почта]</a>
+        <a href="#book">Записаться</a>
+      </div>
+    </div>
+    <p class="disclaimer">Демонстрационная страница. Всё в квадратных скобках — плейсхолдеры: имя, город, метод, стаж, цены, адрес, часы и контакты подставляет специалист.</p>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('.rv').forEach((el) => io.observe(el));
+
+  if (!CSS.supports('animation-timeline: view()')) {
+    const scrub = document.querySelector('.scrub');
+    const frames = [...document.querySelectorAll('.scene .frame')];
+    const chaps = [...document.querySelectorAll('.chap')];
+    const ticks = [...document.querySelectorAll('.ticks b')];
+    const paint = () => {
+      const box = scrub.getBoundingClientRect();
+      const total = box.height - innerHeight;
+      const p = Math.min(1, Math.max(0, -box.top / total));
+      const active = Math.min(frames.length - 1, Math.floor(p * frames.length));
+      frames.forEach((f, i) => { f.style.opacity = i === active ? '1' : '0'; f.style.transition = 'opacity .5s var(--ease)'; });
+      chaps.forEach((c, i) => { c.style.opacity = i === active ? '1' : '0'; c.style.transition = 'opacity .5s var(--ease)'; });
+      ticks.forEach((t, i) => { t.style.background = i === active ? '#4F6B5E' : '#C9CFD4'; });
+    };
+    addEventListener('scroll', () => requestAnimationFrame(paint), { passive: true });
+    paint();
+  }
+</script>
+</body>
+</html>

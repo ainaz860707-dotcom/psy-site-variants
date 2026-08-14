@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Имя Фамилия] — психолог, [город] · вариант 5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"[Имя Фамилия] — психолог","areaServed":"[город]","telephone":"[телефон]"}
+</script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  :root {
+    --bg: #F4EFFF; --ink: #2E2350; --mute: #6F6392;
+    --lilac: #C9B8FF; --peach: #FFC9A8; --mint: #A8ECD4; --sun: #FFE08A; --deep: #6D4BE0;
+    --clay: 18px 22px 44px rgba(84,60,160,.20), -12px -14px 32px rgba(255,255,255,.95),
+            inset 5px 7px 14px rgba(255,255,255,.75), inset -6px -8px 16px rgba(120,92,206,.16);
+    --clay-sm: 10px 12px 24px rgba(84,60,160,.18), -7px -8px 18px rgba(255,255,255,.92),
+               inset 3px 4px 9px rgba(255,255,255,.7), inset -4px -5px 10px rgba(120,92,206,.14);
+    --ease: cubic-bezier(.34,1.42,.64,1); --dur: .55s;
+  }
+  body::after {
+    content: ''; position: fixed; inset: 0; z-index: 70; pointer-events: none; opacity: .3;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E");
+    mix-blend-mode: multiply;
+  }
+  body { margin: 0; color: var(--ink);
+    background:
+      radial-gradient(950px 640px at 84% -8%, rgba(255,201,168,.34), transparent 62%),
+      radial-gradient(820px 580px at -6% 42%, rgba(201,184,255,.40), transparent 60%),
+      var(--bg);
+    font-family: 'Manrope', system-ui, sans-serif; font-size: 17px; line-height: 1.65; overflow-x: hidden; }
+  img { display: block; max-width: 100%; }
+  h1, h2, h3 { font-family: 'Fredoka', sans-serif; font-weight: 600; letter-spacing: -.02em; margin: 0 0 16px; }
+  h2 { font-size: clamp(30px, 4.4vw, 58px); line-height: 1.06; }
+  h3 { font-size: 21px; }
+  p { margin: 0 0 16px; }
+  .wrap { max-width: 1150px; margin: 0 auto; padding: 0 40px; position: relative; z-index: 2; }
+  .caps { font-family: 'Fredoka', sans-serif; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--mute); }
+  .lead { color: var(--mute); max-width: 52ch; }
+
+  .blobs { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+  .blobs span { position: absolute; filter: blur(6px); opacity: .7; }
+  .blobs .b1 { width: 40vw; height: 40vw; left: -10vw; top: -8vw; background: var(--lilac);
+    border-radius: 58% 42% 47% 53% / 50% 45% 55% 50%; animation: morph1 18s ease-in-out infinite alternate, float1 26s ease-in-out infinite alternate; }
+  .blobs .b2 { width: 30vw; height: 30vw; right: -8vw; top: 30vh; background: var(--peach);
+    border-radius: 44% 56% 62% 38% / 52% 48% 52% 48%; animation: morph2 16s ease-in-out infinite alternate, float2 22s ease-in-out infinite alternate; }
+  .blobs .b3 { width: 34vw; height: 34vw; left: 18vw; bottom: -14vw; background: var(--mint);
+    border-radius: 52% 48% 38% 62% / 44% 58% 42% 56%; animation: morph1 22s ease-in-out infinite alternate-reverse, float1 30s ease-in-out infinite alternate-reverse; }
+  @keyframes morph1 { to { border-radius: 42% 58% 61% 39% / 57% 43% 57% 43%; } }
+  @keyframes morph2 { to { border-radius: 62% 38% 42% 58% / 40% 62% 38% 60%; } }
+  @keyframes float1 { to { transform: translate3d(6vw, 5vh, 0) scale(1.12); } }
+  @keyframes float2 { to { transform: translate3d(-5vw, -6vh, 0) scale(1.16); } }
+
+  .js .rv { opacity: 0; transform: translateY(28px) scale(.97); transition: opacity .8s var(--ease), transform .8s var(--ease); transition-delay: calc(var(--i,0) * 90ms); }
+  .js .rv.is-in { opacity: 1; transform: none; }
+
+  .clay { background: var(--bg); border-radius: 44px; box-shadow: var(--clay); }
+  .clay-sm { background: var(--bg); border-radius: 28px; box-shadow: var(--clay-sm); }
+
+  header { position: sticky; top: 16px; z-index: 40; }
+  header .in { width: max-content; max-width: calc(100% - 32px); margin: 0 auto; display: flex; align-items: center; gap: 24px;
+    padding: 12px 12px 12px 26px; border-radius: 999px; }
+  header .brand { font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 17px; }
+  header nav { display: flex; gap: 20px; }
+  header nav a { color: var(--mute); text-decoration: none; font-size: 14px; font-weight: 500; }
+  header nav a:hover { color: var(--deep); }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px; cursor: pointer; font-family: 'Fredoka', sans-serif;
+    font-size: 17px; font-weight: 500; text-decoration: none; border: 0; color: #fff;
+    background: var(--deep); border-radius: 999px; padding: 18px 36px;
+    box-shadow: 0 12px 0 #4E32B4, 0 24px 40px rgba(84,60,160,.35);
+    transition: transform .16s var(--ease), box-shadow .16s var(--ease);
+  }
+  .btn:active { transform: translateY(9px); box-shadow: 0 3px 0 #4E32B4, 0 8px 18px rgba(84,60,160,.3); }
+  .btn.soft { background: var(--bg); color: var(--deep); box-shadow: var(--clay-sm); }
+  .btn.soft:active { box-shadow: inset 6px 8px 16px rgba(120,92,206,.22), inset -6px -8px 16px rgba(255,255,255,.9); transform: none; }
+  header .btn { padding: 13px 26px; font-size: 15px; box-shadow: 0 8px 0 #4E32B4; }
+
+  .hero { padding: 70px 0 90px; }
+  .hero .grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 54px; align-items: center; }
+  .hero h1 { font-size: clamp(40px, 5.8vw, 82px); line-height: 1; }
+  .hero h1 span { color: var(--deep); }
+  .hero .acts { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 32px; }
+  .hero .puff { padding: 40px; position: relative; }
+  .hero .puff .ring {
+    width: 100%; aspect-ratio: 1; border-radius: 50%; background: linear-gradient(150deg, var(--lilac), var(--peach) 55%, var(--sun));
+    box-shadow: inset 14px 18px 34px rgba(255,255,255,.75), inset -16px -20px 40px rgba(120,92,206,.28), 0 30px 60px rgba(84,60,160,.28);
+    display: grid; place-items: center; text-align: center; padding: 40px;
+    animation: breathe 9s ease-in-out infinite alternate;
+  }
+  @keyframes breathe { to { transform: scale(1.04) rotate(3deg); } }
+  .hero .puff .ring b { font-family: 'Fredoka', sans-serif; font-size: clamp(22px, 2.6vw, 34px); color: #3A2A70; line-height: 1.15; }
+  .hero .chips { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
+  .hero .chip { border-radius: 999px; padding: 12px 22px; font-size: 14px; color: var(--mute); box-shadow: var(--clay-sm); }
+
+  .topics { padding: 40px 0 100px; }
+  .topics .deck { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 40px; perspective: 1100px; }
+  .topics .tile {
+    padding: 38px 30px 34px; transform-style: preserve-3d;
+    transform: rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));
+    transition: transform .4s var(--ease);
+  }
+  .topics .tile .ic {
+    width: 86px; height: 86px; border-radius: 32px; display: grid; place-items: center; margin-bottom: 24px;
+    font-size: 32px; transform: translateZ(50px);
+    box-shadow: 10px 12px 24px rgba(84,60,160,.22), inset 4px 5px 10px rgba(255,255,255,.8), inset -5px -6px 12px rgba(120,92,206,.2);
+  }
+  .topics .tile:nth-child(1) .ic { background: var(--lilac); }
+  .topics .tile:nth-child(2) .ic { background: var(--mint); }
+  .topics .tile:nth-child(3) .ic { background: var(--peach); }
+  .topics .tile h3, .topics .tile p { transform: translateZ(26px); }
+  .topics .tile p { margin: 0; color: var(--mute); font-size: 15px; }
+
+  .flow { padding: 20px 0 110px; }
+  .flow .track { position: relative; margin-top: 50px; padding: 46px 40px; }
+  .flow .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; position: relative; }
+  .flow .steps::before {
+    content: ''; position: absolute; left: 6%; right: 6%; top: 34px; height: 10px; border-radius: 999px;
+    background: var(--bg); box-shadow: inset 4px 5px 10px rgba(120,92,206,.22), inset -4px -5px 10px rgba(255,255,255,.9);
+  }
+  .flow .step { position: relative; text-align: center; }
+  .flow .step .ball {
+    width: 70px; height: 70px; border-radius: 50%; margin: 0 auto 22px; display: grid; place-items: center;
+    font-family: 'Fredoka', sans-serif; font-size: 22px; color: #fff; position: relative; z-index: 2;
+    background: var(--deep); box-shadow: 0 14px 26px rgba(84,60,160,.4), inset 4px 6px 12px rgba(255,255,255,.35), inset -5px -7px 14px rgba(50,30,110,.5);
+  }
+  .flow .step:nth-child(2) .ball { background: #8F6BFF; }
+  .flow .step:nth-child(3) .ball { background: #A88BFF; }
+  .flow .step:nth-child(4) .ball { background: #C3AEFF; }
+  .flow .step p { color: var(--mute); font-size: 15px; margin: 0; }
+
+  .plans { padding: 0 0 110px; }
+  .plans .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 42px; }
+  .plans .p { padding: 38px 32px 34px; display: flex; flex-direction: column; text-align: center; }
+  .plans .p .price { font-family: 'Fredoka', sans-serif; font-size: 44px; margin: 14px 0 6px; color: var(--deep); }
+  .plans .p ul { list-style: none; margin: 22px 0 28px; padding: 0; color: var(--mute); font-size: 15px; }
+  .plans .p li { padding: 9px 0; }
+  .plans .p .btn { justify-content: center; margin-top: auto; }
+
+  .faq { padding: 0 0 110px; }
+  .faq .box { padding: 16px 34px; }
+  .faq details { border-bottom: 1px solid rgba(110,90,180,.14); }
+  .faq details:last-child { border-bottom: 0; }
+  .faq summary { list-style: none; cursor: pointer; padding: 24px 0; display: flex; gap: 18px; align-items: center;
+    font-family: 'Fredoka', sans-serif; font-size: 20px; font-weight: 500; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary i { margin-left: auto; font-style: normal; color: var(--deep); font-size: 26px; transition: transform .4s var(--ease); }
+  .faq details[open] summary i { transform: rotate(45deg); }
+  .faq .body { padding: 0 0 24px; color: var(--mute); max-width: 62ch; }
+
+  .book { padding: 0 0 120px; }
+  .book .box { padding: 46px 44px; display: grid; grid-template-columns: 1fr 1fr; gap: 46px; }
+  .book label { display: block; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); margin-bottom: 8px; }
+  .book input, .book select {
+    width: 100%; font-family: inherit; font-size: 16px; color: var(--ink); background: var(--bg);
+    border: 0; border-radius: 999px; padding: 16px 22px;
+    box-shadow: inset 5px 6px 12px rgba(120,92,206,.2), inset -5px -6px 12px rgba(255,255,255,.92);
+  }
+  .book input:focus, .book select:focus { outline: 2px solid var(--deep); outline-offset: 2px; }
+  .book .field { margin-bottom: 16px; }
+  .book .status { min-height: 22px; font-size: 14px; color: var(--deep); }
+
+  footer { padding: 30px 0 60px; color: var(--mute); font-size: 14px; }
+  footer .in { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+
+  @media (max-width: 960px) {
+    .wrap { padding: 0 20px; }
+    .hero .grid, .book .box { grid-template-columns: 1fr; }
+    .topics .deck, .plans .row { grid-template-columns: 1fr; }
+    .flow .steps { grid-template-columns: 1fr 1fr; }
+    .flow .steps::before { display: none; }
+    header nav { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .js .rv { opacity: 1; transform: none; }
+  }
+  @media print { .blobs, header { display: none; } body { background: #fff; } }
+</style>
+</head>
+<body>
+
+<div class="blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+
+<header>
+  <div class="in clay-sm">
+    <span class="brand">[Имя Фамилия]</span>
+    <nav><a href="#topics">Запросы</a><a href="#flow">Как проходит</a><a href="#plans">Цены</a><a href="#faq">Вопросы</a></nav>
+    <a class="btn" href="#book">Записаться</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="caps rv">психолог · [город] · очно и онлайн</p>
+        <h1 class="rv" style="--i:1">Мягко там,<br>где <span>обычно жёстко</span></h1>
+        <p class="lead rv" style="--i:2">Подводку пишет сам психолог: как он работает и с чем к нему
+           приходят. Пока текста нет — здесь плейсхолдер, а не выдуманная фраза.</p>
+        <div class="acts rv" style="--i:3">
+          <a class="btn" href="#book">Записаться</a>
+          <a class="btn soft" href="#flow">Как проходит</a>
+        </div>
+        <div class="chips rv" style="--i:4">
+          <span class="chip">Онлайн и очно</span>
+          <span class="chip">Встреча [N] минут</span>
+          <span class="chip">[метод] подход</span>
+        </div>
+      </div>
+      <div class="clay puff rv" style="--i:2">
+        <div class="ring"><b>[короткая фраза<br>психолога]</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="topics" id="topics">
+  <div class="wrap">
+    <p class="caps rv">запросы</p>
+    <h2 class="rv" style="--i:1">С чем ко мне приходят</h2>
+    <p class="lead rv" style="--i:2">Наведи мышь на плитку — она поворачивается, а иконка выходит вперёд.</p>
+    <div class="deck">
+      <div class="clay tile rv" style="--i:0"><div class="ic">✿</div><h3>[Запрос первый]</h3><p>[как это звучит у человека, который приходит]</p></div>
+      <div class="clay tile rv" style="--i:1"><div class="ic">◕</div><h3>[Запрос второй]</h3><p>[как это звучит у человека, который приходит]</p></div>
+      <div class="clay tile rv" style="--i:2"><div class="ic">✦</div><h3>[Запрос третий]</h3><p>[как это звучит у человека, который приходит]</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <p class="caps rv">как проходит</p>
+    <h2 class="rv" style="--i:1">Четыре шага</h2>
+    <div class="clay track rv" style="--i:2">
+      <div class="steps">
+        <div class="step"><div class="ball">1</div><h3>Заявка</h3><p>Вы оставляете контакт, в ответ приходит свободное время.</p></div>
+        <div class="step"><div class="ball">2</div><h3>Первая встреча</h3><p>[что происходит на первой встрече]</p></div>
+        <div class="step"><div class="ball">3</div><h3>Регулярно</h3><p>[частота и формат встреч]</p></div>
+        <div class="step"><div class="ball">4</div><h3>Завершение</h3><p>[как заканчивается работа]</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plans" id="plans">
+  <div class="wrap">
+    <p class="caps rv">форматы</p>
+    <h2 class="rv" style="--i:1">Встречи и стоимость</h2>
+    <div class="row">
+      <div class="clay p rv" style="--i:0"><h3>Онлайн</h3><div class="price">[цена]</div><span class="caps">встреча [N] минут</span><ul><li>[что входит]</li><li>[что входит]</li><li>[что входит]</li></ul><a class="btn soft" href="#book">Записаться</a></div>
+      <div class="clay p rv" style="--i:1"><h3>Очно</h3><div class="price">[цена]</div><span class="caps">[адрес кабинета]</span><ul><li>[что входит]</li><li>[что входит]</li><li>[что входит]</li></ul><a class="btn" href="#book">Записаться</a></div>
+      <div class="clay p rv" style="--i:2"><h3>Пара</h3><div class="price">[цена]</div><span class="caps">встреча [N] минут</span><ul><li>[что входит]</li><li>[что входит]</li><li>[что входит]</li></ul><a class="btn soft" href="#book">Записаться</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap" style="max-width:900px">
+    <p class="caps rv">вопросы</p>
+    <h2 class="rv" style="--i:1">Что обычно спрашивают</h2>
+    <div class="clay box rv" style="--i:2">
+      <details open><summary>Сколько длится встреча? <i>+</i></summary><div class="body">[ответ психолога]</div></details>
+      <details><summary>Как понять, что подходит именно этот специалист? <i>+</i></summary><div class="body">[ответ психолога]</div></details>
+      <details><summary>Что если я не смогу прийти? <i>+</i></summary><div class="body">[правила переноса]</div></details>
+      <details><summary>Всё сказанное останется между нами? <i>+</i></summary><div class="body">[ответ о конфиденциальности]</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="clay box rv">
+      <div>
+        <p class="caps">запись</p>
+        <h2>Договоримся о времени</h2>
+        <p class="lead">Ответ приходит в течение [срок]. Нужны только имя и способ связи.</p>
+        <form id="form">
+          <div class="field"><label for="nm">Как к вам обращаться</label><input id="nm" type="text" placeholder="[имя]" required></div>
+          <div class="field"><label for="ct">Телефон или почта</label><input id="ct" type="text" placeholder="[способ связи]" required></div>
+          <div class="field"><label for="fm">Формат</label><select id="fm"><option>Онлайн</option><option>Очно</option><option>Пока не решил</option></select></div>
+          <p class="status" id="status" role="status"></p>
+          <button class="btn" type="submit">Отправить</button>
+        </form>
+      </div>
+      <aside>
+        <p class="caps">контакты</p>
+        <p>[телефон]<br>[почта]<br>[мессенджер]</p>
+        <p class="caps" style="margin-top:26px">кабинет</p>
+        <p>[город], [адрес]<br>[как найти]</p>
+        <p class="caps" style="margin-top:26px">часы</p>
+        <p>[дни и время приёма]</p>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap in">
+    <span>[Имя Фамилия] — психолог, [город]</span>
+    <span>[год] · [согласие на обработку данных]</span>
+  </div>
+</footer>
+
+<script>
+  document.documentElement.classList.add('js');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  const io = new IntersectionObserver((es, o) => es.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add('is-in'); o.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('.rv').forEach((el) => io.observe(el));
+
+  if (fine && !still) {
+    document.querySelectorAll('.tile').forEach((c) => {
+      c.addEventListener('pointermove', (e) => {
+        const r = c.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width - .5, py = (e.clientY - r.top) / r.height - .5;
+        c.style.setProperty('--ry', (px * 16).toFixed(2) + 'deg');
+        c.style.setProperty('--rx', (-py * 14).toFixed(2) + 'deg');
+      });
+      c.addEventListener('pointerleave', () => { c.style.setProperty('--ry', '0deg'); c.style.setProperty('--rx', '0deg'); });
+    });
+  }
+
+  const form = document.getElementById('form');
+  const status = document.getElementById('status');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const nm = document.getElementById('nm'), ct = document.getElementById('ct');
+    if (!nm.value.trim() || !ct.value.trim()) {
+      status.textContent = 'Заполните имя и способ связи.';
+      (nm.value.trim() ? ct : nm).focus(); return;
+    }
+    status.textContent = 'Отправляем…';
+    setTimeout(() => { status.textContent = 'Заявка ушла. Отправка ещё не подключена — это демонстрация формы.'; }, 700);
+  });
+</script>
+</body>
+</html>

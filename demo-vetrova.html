@@ -1,0 +1,976 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Анна Ветрова — психолог в Казани · демонстрационная страница</title>
+<meta name="description" content="Анна Ветрова — психолог в Казани. КПТ и схема-терапия, очно и онлайн, встреча 50 минут. Демонстрационная страница с вымышленными данными.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&family=Space+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Анна Ветрова — психолог",
+  "description": "Частная практика психолога в Казани. КПТ и схема-терапия, очные и онлайн-консультации.",
+  "areaServed": "Казань",
+  "telephone": "+7 900 000-00-00",
+  "address": { "@type": "PostalAddress", "addressLocality": "Казань", "streetAddress": "улица Профсоюзная, 19, офис 312" },
+  "provider": { "@type": "Person", "name": "Анна Ветрова", "jobTitle": "психолог" }
+}
+</script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  :root {
+    --void: #05070C;
+    --void-2: #0A0E16;
+    --light: #DFE5F2;
+    --beam: #9CC3FF;
+    --ember: #FF5E4D;
+    --dim: #6E778C;
+    --line: #1B212D;
+    --ease: cubic-bezier(.16,1,.3,1);
+    --dur: .8s;
+  }
+  body {
+    margin: 0; color: var(--light); font-family: 'Space Grotesk', system-ui, sans-serif;
+    font-weight: 300; font-size: 17px; line-height: 1.66;
+    background:
+      radial-gradient(1200px 800px at 78% -8%, rgba(156,195,255,.10), transparent 64%),
+      radial-gradient(900px 700px at 8% 34%, rgba(255,94,77,.07), transparent 62%),
+      radial-gradient(1000px 900px at 50% 108%, rgba(156,195,255,.06), transparent 60%),
+      var(--void);
+  }
+  body::after {
+    content: ''; position: fixed; inset: 0; z-index: 80; pointer-events: none; opacity: .34;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");
+    mix-blend-mode: screen;
+  }
+  img { display: block; max-width: 100%; }
+
+  #dust { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+  .page { position: relative; z-index: 1; }
+
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 56px; }
+  .narrow { max-width: 820px; }
+  h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-weight: 300; letter-spacing: -.01em; }
+  h2 { font-size: clamp(34px, 4.4vw, 62px); line-height: 1.02; margin: 0 0 20px; }
+  h3 { font-size: 24px; line-height: 1.24; margin: 0 0 10px; }
+  p { margin: 0 0 18px; }
+  .lead { font-size: 19px; line-height: 1.66; color: #AEB7C9; max-width: 56ch; }
+  .kicker {
+    font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: var(--beam);
+    margin: 0 0 20px; font-weight: 400;
+  }
+  .slot { color: var(--dim); }
+  .rule { height: 1px; background: var(--line); border: 0; margin: 0; }
+
+  a.btn, button.btn {
+    display: inline-flex; align-items: center; gap: 12px; cursor: pointer;
+    font-family: inherit; font-size: 12px; letter-spacing: .24em; text-transform: uppercase; font-weight: 500;
+    background: transparent; color: var(--light); border: 1px solid #2A3242; border-radius: 0;
+    padding: 18px 34px; text-decoration: none; position: relative; overflow: hidden;
+    transition: border-color .5s var(--ease), color .5s var(--ease);
+  }
+  a.btn::before, button.btn::before {
+    content: ''; position: absolute; inset: 0; background: var(--light);
+    transform: scaleX(0); transform-origin: left; transition: transform .55s var(--ease);
+  }
+  a.btn span, button.btn span { position: relative; }
+  a.btn:hover, button.btn:hover { color: var(--void); border-color: var(--light); }
+  a.btn:hover::before, button.btn:hover::before { transform: scaleX(1); }
+  a.btn.solid { border-color: var(--ember); }
+  a.btn.solid:hover { border-color: var(--ember); color: var(--void); }
+  a.btn.solid::before { background: var(--ember); }
+  a.link { color: var(--light); text-decoration: none; border-bottom: 1px solid var(--ember); padding-bottom: 2px; }
+  a.link:hover { color: var(--ember); }
+
+  .js .rv { opacity: 0; transform: translateY(26px); transition: opacity 1s var(--ease), transform 1s var(--ease); transition-delay: calc(var(--i, 0) * 90ms); }
+  .js .rv.is-in { opacity: 1; transform: none; }
+
+  header.top {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 70;
+    transition: background .5s var(--ease), border-color .5s var(--ease);
+    border-bottom: 1px solid transparent;
+  }
+  header.top.stuck { background: rgba(5,7,12,.82); backdrop-filter: blur(10px); border-bottom-color: var(--line); }
+  header.top .in { display: flex; align-items: center; gap: 32px; padding: 20px 56px; }
+  header.top .name { font-size: 11px; letter-spacing: .3em; text-transform: uppercase; }
+  header.top nav { display: flex; gap: 28px; margin-left: auto; }
+  header.top nav a, header.top .call a { color: #AEB7C9; text-decoration: none; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; }
+  header.top nav a:hover, header.top .call a:hover { color: var(--light); }
+
+  .hero { min-height: 100vh; display: flex; align-items: center; padding: 120px 0 90px; position: relative; }
+  .hero .grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 60px; align-items: center; }
+  .hero h1 {
+    font-size: clamp(48px, 8vw, 116px); line-height: .94; margin: 0 0 30px; letter-spacing: -.03em;
+  }
+  .hero h1 em { font-style: italic; color: var(--beam); }
+  .hero h1 span { display: block; overflow: hidden; }
+  .hero h1 span i { display: block; font-style: inherit; animation: rise 1.3s var(--ease) both; }
+  .hero h1 span:nth-child(1) i { animation-delay: .1s; }
+  .hero h1 span:nth-child(2) i { animation-delay: .26s; }
+  .hero h1 span:nth-child(3) i { animation-delay: .42s; }
+  @keyframes rise { from { transform: translateY(110%); } }
+  .hero .acts { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 36px; }
+  .hero .facts { display: grid; gap: 22px; border-left: 1px solid var(--line); padding-left: 28px; }
+  .hero .facts b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 300; }
+  .hero .facts span { font-size: 10px; letter-spacing: .26em; text-transform: uppercase; color: var(--dim); }
+  .hero .note { font-size: 13px; color: var(--dim); margin: 26px 0 0; max-width: 46ch; }
+  .hero .down { position: absolute; left: 56px; bottom: 34px; font-size: 10px; letter-spacing: .3em; text-transform: uppercase; color: var(--dim); }
+
+  .story { position: relative; min-height: 200vh; }
+  .stage {
+    position: sticky; top: 0; height: 100vh; z-index: 0; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .stage .plate { position: absolute; inset: 0; }
+  .stage .hero__video {
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+    opacity: 0; transition: opacity 1s var(--ease);
+  }
+  .story.is-live .hero__video { opacity: .66; }
+  .stage .hero__poster {
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+    opacity: .4; transition: opacity 1s var(--ease);
+  }
+  .story.is-live .hero__poster { opacity: 0; }
+  .stage .veil {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(58% 58% at 50% 46%, rgba(5,7,12,.12), rgba(5,7,12,.9) 76%),
+      linear-gradient(180deg, rgba(5,7,12,.9), rgba(5,7,12,.25) 40%, rgba(5,7,12,.92));
+  }
+  .stage #stage3d { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; }
+  .stage .film { width: min(96%, 1180px); position: relative; z-index: 2; transition: opacity .8s var(--ease); }
+  .story.has3d .film { opacity: 0; }
+  .story.has3d.is-live .hero__video { opacity: .34; }
+  .stage .marks {
+    position: absolute; left: 56px; top: 50%; transform: translateY(-50%);
+    list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; z-index: 3;
+  }
+  .stage .marks li {
+    font-size: 10px; letter-spacing: .26em; color: #7B849B; display: flex; align-items: center; gap: 12px;
+    transition: color .6s var(--ease); text-shadow: 0 0 10px rgba(5,7,12,.95), 0 0 3px rgba(5,7,12,.9);
+  }
+  .stage .marks li::before {
+    content: ''; width: 16px; height: 1px; background: #2A3242;
+    transition: width .6s var(--ease), background .6s var(--ease);
+  }
+  .stage .marks li.on { color: var(--beam); }
+  .stage .marks li.on::before { width: 46px; background: var(--beam); }
+
+  .chapters { position: relative; z-index: 2; }
+  .chap { min-height: 100vh; display: flex; align-items: center; justify-content: flex-end; padding: 0 56px; }
+  .chap .panel {
+    max-width: 430px; padding: 34px 0 34px 30px; border-left: 1px solid var(--line);
+    background: linear-gradient(90deg, rgba(5,7,12,0), rgba(5,7,12,.86) 22%);
+    backdrop-filter: blur(2px);
+  }
+  .chap .no { font-size: 10px; letter-spacing: .3em; text-transform: uppercase; color: var(--ember); margin: 0 0 16px; }
+  .chap h2 { font-size: clamp(28px, 3.1vw, 46px); }
+  .chap p { color: #AEB7C9; }
+  .chap .aside { font-size: 14px; color: var(--dim); border-left: 1px solid var(--ember); padding-left: 14px; margin-top: 18px; }
+
+  .film .sc { opacity: 0; }
+  .film .sc-a { opacity: 1; }
+  .film .ink { fill: none; stroke: var(--light); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .film .thin { fill: none; stroke: var(--light); stroke-width: 1; opacity: .5; }
+  .film .warm { fill: none; stroke: var(--ember); stroke-width: 1.6; }
+  .film .fill-dark { fill: var(--void-2); stroke: var(--light); stroke-width: 1.6; }
+  .film .cone { fill: url(#beamgrad); }
+  .film .glow { fill: var(--beam); opacity: .5; }
+  .film .draw { stroke-dasharray: 1600; stroke-dashoffset: 1600; }
+  .film .piece { transform-box: fill-box; transform-origin: center; }
+  .film .hexline { stroke-dasharray: 900; stroke-dashoffset: 900; }
+  .film .figure { fill: var(--void-2); stroke: var(--light); stroke-width: 1.6; }
+
+  @supports (animation-timeline: view()) {
+    .story { timeline-scope: --film; }
+    .chapters { view-timeline-name: --film; view-timeline-axis: block; }
+    .film .sc, .film .draw, .film .hexline, .film .piece, .film .cone, .film .row-item {
+      animation-timeline: --film; animation-timing-function: linear; animation-fill-mode: both;
+    }
+    .film .sc-a { animation-name: hold-out; animation-range: cover 25% cover 31%; }
+    .film .sc-b { animation-name: hold-in-out; animation-range: cover 25% cover 48%; }
+    .film .sc-c { animation-name: hold-in-out; animation-range: cover 42% cover 65%; }
+    .film .sc-d { animation-name: hold-in-out; animation-range: cover 59% cover 82%; }
+    .film .sc-e { animation-name: hold-in; animation-range: cover 74% cover 82%; }
+    .film .cone { animation-name: cone-open; animation-range: cover 0% cover 16%; }
+    .film .draw { animation-name: draw-line; animation-range: cover 2% cover 16%; }
+    .film .piece { animation-name: implode; animation-range: cover 24% cover 40%; }
+    .film .hexline { animation-name: draw-hex; animation-range: cover 60% cover 74%; }
+    .film .row-item { animation-name: step-up; animation-range: cover 74% cover 84%; }
+    .film .row-item:nth-child(2) { animation-range: cover 75% cover 85%; }
+    .film .row-item:nth-child(3) { animation-range: cover 76% cover 86%; }
+    .film .row-item:nth-child(4) { animation-range: cover 77% cover 87%; }
+    .film .row-item:nth-child(5) { animation-range: cover 78% cover 88%; }
+  }
+  @keyframes hold-out { from { opacity: 1; } to { opacity: 0; } }
+  @keyframes hold-in { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes hold-in-out { 0% { opacity: 0; } 24% { opacity: 1; } 76% { opacity: 1; } 100% { opacity: 0; } }
+  @keyframes cone-open { from { opacity: 0; transform: scaleX(.2); } to { opacity: 1; transform: scaleX(1); } }
+  @keyframes draw-line { from { stroke-dashoffset: 1600; } to { stroke-dashoffset: 0; } }
+  @keyframes draw-hex { from { stroke-dashoffset: 900; } to { stroke-dashoffset: 0; } }
+  @keyframes implode {
+    from { transform: translate(var(--dx), var(--dy)) rotate(var(--r, 0deg)); opacity: .55; }
+    to { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  }
+  @keyframes step-up { from { opacity: .12; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
+
+  .brandblock { padding: 140px 0; text-align: center; position: relative; }
+  .brandblock .mark { width: 74px; margin: 0 auto 26px; }
+  .brandblock h2 { font-size: clamp(38px, 6vw, 84px); letter-spacing: .16em; text-transform: uppercase; font-weight: 300; margin: 0 0 14px; }
+  .brandblock p { font-size: 11px; letter-spacing: .34em; text-transform: uppercase; color: var(--dim); }
+
+  .specs { padding: 0 0 120px; }
+  .specs .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+  .specs dl { margin: 0; border-top: 1px solid var(--line); }
+  .specs .row { display: flex; justify-content: space-between; gap: 24px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .specs dt { font-size: 10px; letter-spacing: .26em; text-transform: uppercase; color: var(--dim); }
+  .specs dd { margin: 0; text-align: right; color: #AEB7C9; }
+
+  .formats { padding: 0 0 120px; }
+  .formats .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 40px; }
+  .formats .cards > div { background: var(--void); padding: 36px 30px; transition: background .6s var(--ease); }
+  .formats .cards > div:hover { background: var(--void-2); }
+  .formats .price { font-family: 'Cormorant Garamond', serif; font-size: 34px; margin: 18px 0 6px; }
+  .formats ul { margin: 16px 0 0; padding-left: 18px; color: #AEB7C9; }
+  .formats li { margin-bottom: 6px; }
+
+  .about { padding: 0 0 120px; }
+  .about .grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 56px; align-items: start; }
+  .about .portrait { border: 1px solid var(--line); background: var(--void-2); aspect-ratio: 3/4; display: flex; align-items: center; justify-content: center; padding: 28px; }
+  .about .portrait p { font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--dim); text-align: center; margin: 0; font-size: 16px; }
+
+  .faq { padding: 0 0 120px; }
+  .faq details { border-top: 1px solid var(--line); padding: 22px 0; }
+  .faq details:last-of-type { border-bottom: 1px solid var(--line); }
+  .faq summary { cursor: pointer; list-style: none; font-family: 'Cormorant Garamond', serif; font-size: 24px; display: flex; justify-content: space-between; gap: 20px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary i { font-style: normal; color: var(--ember); display: inline-block; transition: transform .5s var(--ease); }
+  .faq details[open] summary i { transform: rotate(45deg); }
+  .faq details p { margin: 14px 0 0; max-width: 70ch; color: #AEB7C9; }
+
+  .book { padding: 0 0 130px; }
+  .book .inner { border: 1px solid var(--line); padding: 60px; background: linear-gradient(160deg, var(--void-2), var(--void) 70%); }
+  .book .grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; }
+  .book label { display: block; font-size: 10px; letter-spacing: .26em; text-transform: uppercase; color: var(--dim); margin-bottom: 8px; }
+  .book input, .book textarea {
+    width: 100%; background: transparent; border: 0; border-bottom: 1px solid #2A3242; color: var(--light);
+    font-family: inherit; font-size: 17px; padding: 12px 0; margin-bottom: 28px;
+  }
+  .book input:focus, .book textarea:focus { outline: none; border-bottom-color: var(--beam); }
+  .book textarea { min-height: 96px; resize: vertical; }
+
+  footer.bottom { padding: 40px 0 60px; font-size: 13px; color: var(--dim); border-top: 1px solid var(--line); }
+  footer.bottom .in { display: flex; gap: 24px; flex-wrap: wrap; justify-content: space-between; }
+
+  @media (max-width: 900px) {
+    .wrap { padding: 0 22px; }
+    header.top .in { padding: 16px 22px; }
+    header.top nav { display: none; }
+    .hero { min-height: auto; padding: 120px 0 70px; }
+    .hero .grid, .about .grid, .book .grid, .specs .grid { grid-template-columns: 1fr; gap: 34px; }
+    .hero .down { display: none; }
+    .formats .cards { grid-template-columns: 1fr; }
+    .stage { height: 62vh; }
+    .stage .marks { left: 18px; }
+    .chap { min-height: 92vh; padding: 0 22px; justify-content: stretch; }
+    .chap .panel { max-width: none; padding: 26px 0 26px 18px; background: rgba(5,7,12,.9); }
+    .book .inner { padding: 30px 22px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .js .rv, .js .rv.is-in { opacity: 1; transform: none; transition: none; }
+    .hero h1 span i { animation: none; }
+    .film * { animation: none !important; }
+    .film .sc { opacity: 0; }
+    .film .sc-a { opacity: 1; }
+    .film .draw, .film .hexline { stroke-dashoffset: 0; }
+    #dust { display: none; }
+  }
+
+  @media print {
+    body { background: #fff; color: #000; }
+    body::after, #dust, .stage, header.top { display: none; }
+    .chap { min-height: 0; padding: 0 0 18px; page-break-inside: avoid; }
+    .chap .panel { max-width: none; background: none; border-left: 0; padding: 0; }
+    .chap p, .lead, .specs dd, .faq details p { color: #000; }
+    .book .inner { border-color: #000; background: none; }
+    .js .rv, .js .rv.is-in { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<canvas id="dust" aria-hidden="true"></canvas>
+
+<div class="page">
+<header class="top">
+  <div class="in">
+    <span class="name">Анна Ветрова</span>
+    <nav>
+      <a href="#story">История</a>
+      <a href="#formats">Форматы</a>
+      <a href="#about">Обо мне</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <span class="call"><a href="tel:+79000000000">+7 900 000-00-00</a></span>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="kicker">Психолог · Казань · очно и онлайн</p>
+        <h1>
+          <span><i>Темнота —</i></span>
+          <span><i>это просто</i></span>
+          <span><i><em>нехватка света.</em></i></span>
+        </h1>
+        <p class="lead">Пять глав: от состояния, в котором человек решает написать, до встречи,
+          после которой работа заканчивается. Сцена ведётся прокруткой — вниз она собирается,
+          вверх разбирается обратно, потому что движение привязано к позиции на странице,
+          а не ко времени.</p>
+        <div class="acts">
+          <a class="btn solid" href="#book"><span>Записаться</span></a>
+          <a class="btn" href="#story"><span>Смотреть историю</span></a>
+        </div>
+      </div>
+      <div>
+        <div class="facts">
+          <div><b>9</b><span>лет практики</span></div>
+          <div><b>1400</b><span>встреч проведено</span></div>
+          <div><b>Казань</b><span>очно и онлайн</span></div>
+        </div>
+        <p class="note">Демонстрационная страница. Анна Ветрова — вымышленный персонаж; цифры,
+          цены, адрес и телефон придуманы для теста вёрстки и не относятся ни к одному
+          настоящему специалисту.</p>
+      </div>
+    </div>
+  </div>
+  <span class="down">Прокрутите ↓</span>
+</section>
+
+<section class="story" id="story" data-hero>
+  <div class="stage">
+    <div class="plate">
+      <img class="hero__poster" src="media/night-sky-poster.jpg" width="1280" height="720"
+           alt="Ночное небо с Млечным Путём над пустынным деревом — кадр свободной съёмки">
+      <video class="hero__video" data-src="media/night-sky-scrub.mp4" muted playsinline
+             disablepictureinpicture aria-hidden="true"></video>
+      <div class="veil" aria-hidden="true"></div>
+    </div>
+    <canvas id="stage3d" aria-hidden="true"></canvas>
+    <div class="film" aria-hidden="true">
+      <svg viewBox="0 0 1200 620" width="100%" height="100%" role="presentation" focusable="false">
+        <defs>
+          <linearGradient id="beamgrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#9CC3FF" stop-opacity=".34" />
+            <stop offset="100%" stop-color="#9CC3FF" stop-opacity="0" />
+          </linearGradient>
+          <radialGradient id="halo">
+            <stop offset="0%" stop-color="#9CC3FF" stop-opacity=".5" />
+            <stop offset="100%" stop-color="#9CC3FF" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+
+        <g class="sc sc-a">
+          <polygon class="cone" points="560,40 640,40 800,560 400,560" style="transform-origin: 600px 40px" />
+          <ellipse cx="600" cy="556" rx="190" ry="26" fill="url(#halo)" />
+          <g class="figure">
+            <path d="M600 250 c-34 0 -58 24 -58 56 v18 c-46 16 -74 52 -74 96 v136 h264 v-136 c0 -44 -28 -80 -74 -96 v-18 c0 -32 -24 -56 -58 -56 z" />
+            <path class="draw thin" d="M600 306 v230 M542 420 h116" />
+          </g>
+        </g>
+
+        <g class="sc sc-b">
+          <g class="ink">
+            <g class="piece" style="--dx:-210px; --dy:-120px; --r:-14deg"><rect x="470" y="150" width="120" height="70" rx="10" /></g>
+            <g class="piece" style="--dx:200px; --dy:-140px; --r:12deg"><rect x="610" y="150" width="120" height="70" rx="10" /></g>
+            <g class="piece" style="--dx:-260px; --dy:20px; --r:18deg"><rect x="430" y="240" width="90" height="150" rx="10" /></g>
+            <g class="piece" style="--dx:250px; --dy:30px; --r:-16deg"><rect x="680" y="240" width="90" height="150" rx="10" /></g>
+            <g class="piece" style="--dx:0px; --dy:-190px; --r:8deg"><circle cx="600" cy="180" r="42" /></g>
+            <g class="piece" style="--dx:-150px; --dy:150px; --r:-22deg"><rect x="470" y="410" width="110" height="60" rx="8" /></g>
+            <g class="piece" style="--dx:160px; --dy:160px; --r:20deg"><rect x="620" y="410" width="110" height="60" rx="8" /></g>
+            <g class="piece" style="--dx:-90px; --dy:230px; --r:-8deg"><rect x="520" y="490" width="70" height="90" rx="8" /></g>
+            <g class="piece" style="--dx:100px; --dy:240px; --r:10deg"><rect x="610" y="490" width="70" height="90" rx="8" /></g>
+            <g class="piece" style="--dx:-330px; --dy:-40px; --r:26deg"><path d="M330 300 l60 -18 l0 44 z" /></g>
+            <g class="piece" style="--dx:330px; --dy:-50px; --r:-26deg"><path d="M870 300 l-60 -18 l0 44 z" /></g>
+            <g class="piece" style="--dx:-40px; --dy:-260px; --r:14deg"><rect x="556" y="96" width="88" height="26" rx="8" /></g>
+            <g class="piece" style="--dx:60px; --dy:-250px; --r:-12deg"><circle cx="600" cy="70" r="14" /></g>
+            <g class="piece" style="--dx:-380px; --dy:120px; --r:-30deg"><rect x="300" y="440" width="64" height="22" rx="8" /></g>
+            <g class="piece" style="--dx:380px; --dy:130px; --r:30deg"><rect x="836" y="440" width="64" height="22" rx="8" /></g>
+            <g class="piece" style="--dx:0px; --dy:280px; --r:0deg"><rect x="566" y="240" width="68" height="150" rx="12" /></g>
+          </g>
+        </g>
+
+        <g class="sc sc-c">
+          <g class="thin">
+            <path d="M180 480 C 380 380, 480 300, 600 300 S 820 380, 1020 480" />
+            <path d="M180 520 C 380 430, 480 360, 600 360 S 820 430, 1020 520" />
+            <path d="M180 440 C 380 330, 480 240, 600 240 S 820 330, 1020 440" />
+          </g>
+          <g class="warm">
+            <circle cx="600" cy="300" r="8" />
+            <path class="draw" d="M600 300 L 380 200 M600 300 L 820 200 M600 300 L 460 470 M600 300 L 740 470 M600 300 L 600 120" />
+          </g>
+          <g class="glow">
+            <circle cx="380" cy="200" r="4" />
+            <circle cx="820" cy="200" r="4" />
+            <circle cx="460" cy="470" r="4" />
+            <circle cx="740" cy="470" r="4" />
+            <circle cx="600" cy="120" r="4" />
+          </g>
+        </g>
+
+        <g class="sc sc-d">
+          <g class="ink hexline" style="transform-origin: 600px 310px">
+            <polygon points="600,120 764,215 764,405 600,500 436,405 436,215" />
+            <polygon points="600,180 712,245 712,375 600,440 488,375 488,245" />
+            <path d="M600 120 V500 M436 215 L764 405 M764 215 L436 405" />
+          </g>
+          <g class="thin">
+            <polygon points="600,240 660,275 660,345 600,380 540,345 540,275" />
+          </g>
+        </g>
+
+        <g class="sc sc-e">
+          <g class="figure">
+            <g class="row-item" style="transform-box: fill-box; transform-origin: bottom"><path d="M240 360 c-24 0 -40 17 -40 39 v13 c-32 11 -52 36 -52 67 v95 h184 v-95 c0 -31 -20 -56 -52 -67 v-13 c0 -22 -16 -39 -40 -39 z" /></g>
+            <g class="row-item" style="transform-box: fill-box; transform-origin: bottom"><path d="M420 330 c-27 0 -45 19 -45 44 v14 c-36 12 -58 40 -58 75 v111 h206 v-111 c0 -35 -22 -63 -58 -75 v-14 c0 -25 -18 -44 -45 -44 z" /></g>
+            <g class="row-item" style="transform-box: fill-box; transform-origin: bottom"><path d="M600 290 c-31 0 -52 22 -52 51 v16 c-42 14 -67 47 -67 87 v130 h238 v-130 c0 -40 -25 -73 -67 -87 v-16 c0 -29 -21 -51 -52 -51 z" /></g>
+            <g class="row-item" style="transform-box: fill-box; transform-origin: bottom"><path d="M780 330 c-27 0 -45 19 -45 44 v14 c-36 12 -58 40 -58 75 v111 h206 v-111 c0 -35 -22 -63 -58 -75 v-14 c0 -25 -18 -44 -45 -44 z" /></g>
+            <g class="row-item" style="transform-box: fill-box; transform-origin: bottom"><path d="M960 360 c-24 0 -40 17 -40 39 v13 c-32 11 -52 36 -52 67 v95 h184 v-95 c0 -31 -20 -56 -52 -67 v-13 c0 -22 -16 -39 -40 -39 z" /></g>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <ol class="marks" aria-hidden="true">
+      <li data-mark="1">I</li>
+      <li data-mark="2">II</li>
+      <li data-mark="3">III</li>
+      <li data-mark="4">IV</li>
+      <li data-mark="5">V</li>
+    </ol>
+  </div>
+
+  <div class="chapters">
+    <article class="chap" data-chap="1">
+      <div class="panel">
+        <p class="no">Глава I</p>
+        <h2 class="rv">Что происходит, когда справляться перестаёт получаться?</h2>
+        <p class="rv" style="--i:1">Утро начинается с усталости, которой не было вечером. Дела делаются, но радости в них
+          нет, а к ночи остаётся раздражение и ощущение, что день прошёл мимо. Обычно к этому
+          моменту человек уже пробовал отпуск, спорт и «взять себя в руки» — и заметил, что
+          хватает на неделю.</p>
+        <p class="rv aside" style="--i:2">Если состояние держится дольше двух-трёх недель и мешает спать или работать — это уже
+          не про лень и не про характер.</p>
+      </div>
+    </article>
+
+    <article class="chap" data-chap="2">
+      <div class="panel">
+        <p class="no">Глава II</p>
+        <h2 class="rv">Из чего на самом деле состоит это состояние?</h2>
+        <p class="rv" style="--i:1">То, что называется одним словом «тревога», обычно состоит из четырёх разных вещей:
+          мысли, телесной реакции, привычного действия и того, чего человек избегает. Разложенное
+          на части перестаёт быть монолитом — с каждой частью можно работать отдельно, и это
+          первое, что приносит облегчение.</p>
+        <p class="rv aside" style="--i:2">Отвечаю в течение дня — в мессенджере или по почте, как вам удобнее.</p>
+      </div>
+    </article>
+
+    <article class="chap" data-chap="3">
+      <div class="panel">
+        <p class="no">Глава III</p>
+        <h2 class="rv">Почему помогает именно разговор?</h2>
+        <p class="rv" style="--i:1">Встреча идёт 50 минут, обычно раз в неделю. Начинаем с того, что было за неделю, дальше
+          берём одну ситуацию и разбираем её по частям. В конце договариваемся о небольшом шаге
+          до следующего раза — не о домашнем задании, а о наблюдении за собой.</p>
+        <p class="rv aside" style="--i:2">Очно — Казань, улица Профсоюзная, 19, офис 312. Или видеосвязь, если так удобнее.</p>
+      </div>
+    </article>
+
+    <article class="chap" data-chap="4">
+      <div class="panel">
+        <p class="no">Глава IV</p>
+        <h2 class="rv">Что удерживает всю конструкцию?</h2>
+        <p class="rv" style="--i:1">Работаю в когнитивно-поведенческой терапии и схема-терапии. Если коротко: смотрим, какие
+          мысли запускают состояние и какие привычные ходы его удерживают, и меняем не характер,
+          а эти ходы. Чего точно не будет: советов «просто мыслите позитивно», разбора снов
+          и оценок вашей жизни.</p>
+        <p class="rv aside" style="--i:2">КФУ, психология, 2016. Переподготовка по КПТ, 2019. Личная терапия и супервизия —
+          регулярно.</p>
+      </div>
+    </article>
+
+    <article class="chap" data-chap="5">
+      <div class="panel">
+        <p class="no">Глава V</p>
+        <h2 class="rv">Кем человек выходит из этой работы?</h2>
+        <p class="rv" style="--i:1">Работа заканчивается, когда то, что мы разбирали вдвоём, человек начинает делать сам
+          и без меня: замечает мысль, узнаёт свой привычный ход, выбирает другой. На последней
+          встрече проговариваем, что именно сработало, — чтобы это осталось в руках, а не
+          в тетради.</p>
+        <p class="rv aside" style="--i:2">Вернуться можно в любой момент — одной встречей, без того чтобы начинать всё заново.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="brandblock">
+  <div class="wrap">
+    <svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+      <polygon points="50,6 88,28 88,72 50,94 12,72 12,28" fill="none" stroke="#DFE5F2" stroke-width="2" />
+      <polygon points="50,26 71,38 71,62 50,74 29,62 29,38" fill="none" stroke="#9CC3FF" stroke-width="1.4" />
+    </svg>
+    <h2 class="rv">Анна Ветрова</h2>
+    <p class="rv" style="--i:1">Разобрать по частям то, что кажется одним комком · Казань</p>
+  </div>
+</section>
+
+<section class="specs">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="kicker rv">Как устроена работа</p>
+        <h2 class="rv" style="--i:1">Сухие данные<br>без обещаний</h2>
+        <p class="lead rv" style="--i:2">Без обещаний «результат за месяц» и «избавлю от тревоги
+          навсегда». Ниже — только то, что можно проверить до записи: сколько идёт встреча,
+          как часто, в каком методе и сколько это стоит.</p>
+      </div>
+      <div>
+        <dl class="rv">
+          <div class="row"><dt>Длительность встречи</dt><dd>50 минут</dd></div>
+          <div class="row"><dt>Частота</dt><dd>раз в неделю</dd></div>
+          <div class="row"><dt>Формат</dt><dd>очно в Казани и онлайн</dd></div>
+          <div class="row"><dt>Метод</dt><dd>КПТ, схема-терапия</dd></div>
+          <div class="row"><dt>Образование</dt><dd>КФУ, психология, 2016</dd></div>
+          <div class="row"><dt>Языки</dt><dd>русский, татарский</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="formats" id="formats">
+  <div class="wrap">
+    <p class="kicker rv">Форматы</p>
+    <h2 class="rv" style="--i:1">Сколько стоит встреча</h2>
+    <div class="cards">
+      <div class="rv">
+        <h3>Онлайн-консультация</h3>
+        <p class="price">3 500 ₽</p>
+        <p class="slot">50 минут, видеосвязь</p>
+        <ul>
+          <li>Из любого города и часового пояса</li>
+          <li>Ссылка приходит за час до встречи</li>
+          <li>Перенос без потери оплаты — за сутки</li>
+        </ul>
+      </div>
+      <div class="rv" style="--i:1">
+        <h3>Очная встреча</h3>
+        <p class="price">4 500 ₽</p>
+        <p class="slot">50 минут, Казань</p>
+        <ul>
+          <li>Профсоюзная, 19 — офис 312, третий этаж</li>
+          <li>Отдельный вход со двора, без общей приёмной</li>
+          <li>Десять минут тишины и чай до начала</li>
+        </ul>
+      </div>
+      <div class="rv" style="--i:2">
+        <h3>Работа с парой</h3>
+        <p class="price">6 500 ₽</p>
+        <p class="slot">90 минут, очно или онлайн</p>
+        <ul>
+          <li>Говорят оба по очереди, без судьи в кресле</li>
+          <li>Первая встреча — о том, о чём спор на самом деле</li>
+          <li>Дальше обычно раз в две недели</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="grid">
+      <div class="portrait rv">
+        <p>Портрета нет: Анна Ветрова —<br>вымышленный персонаж,<br>а чужое лицо на странице
+          психолога вводит в заблуждение.</p>
+      </div>
+      <div>
+        <p class="kicker rv">Обо мне</p>
+        <h2 class="rv" style="--i:1">Анна Ветрова</h2>
+        <p class="rv" style="--i:2">Девять лет в частной практике. Чаще всего приходят с тревогой, выгоранием и ощущением,
+          что жизнь идёт по чужому сценарию. КПТ выбрала потому, что в ней видно, что именно мы
+          делаем и зачем: не «работаем над собой» вообще, а меняем конкретный ход.</p>
+        <p class="rv" style="--i:3">Не работаю с зависимостями и с состояниями, где нужна медикаментозная поддержка, —
+          в этих случаях направляю к коллегам-психиатрам, с которыми давно на связи.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap narrow">
+    <p class="kicker rv">Вопросы</p>
+    <h2 class="rv" style="--i:1">Что спрашивают до первой встречи</h2>
+    <details class="rv" style="--i:2">
+      <summary>Сколько длится встреча? <i>+</i></summary>
+      <p>Пятьдесят минут. Обычно раз в неделю первые полтора-два месяца, дальше реже — по самочувствию.</p>
+    </details>
+    <details class="rv" style="--i:3">
+      <summary>Как понять, что подходит именно этот специалист? <i>+</i></summary>
+      <p>Обычно к третьей встрече становится понятно: легче ли вам говорить и сдвинулось ли что-то. Если не подошло — скажите прямо, помогу выбрать другого специалиста. Это нормальная часть работы, а не провал.</p>
+    </details>
+    <details class="rv" style="--i:4">
+      <summary>Что будет, если я не смогу прийти? <i>+</i></summary>
+      <p>Перенос без потери оплаты — если предупредить за сутки. Позже — встреча считается состоявшейся: это время я уже никому не отдам.</p>
+    </details>
+    <details class="rv" style="--i:5">
+      <summary>Всё сказанное останется между нами? <i>+</i></summary>
+      <p>Да. Исключения ровно два: угроза жизни — вашей или чужой — и запрос суда. Об этом я обязана сообщить и предупреждаю об этом на первой встрече.</p>
+    </details>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="inner">
+      <div class="grid">
+        <div>
+          <p class="kicker">Запись</p>
+          <h2>Написать и договориться о времени</h2>
+          <form onsubmit="return false">
+            <div>
+              <label for="nm">Как к вам обращаться</label>
+              <input id="nm" name="nm" type="text" required placeholder="Как вас зовут">
+            </div>
+            <div>
+              <label for="ct">Способ связи</label>
+              <input id="ct" name="ct" type="text" required placeholder="Телефон или ник в мессенджере">
+            </div>
+            <div>
+              <label for="ms">С чем хотите поработать</label>
+              <textarea id="ms" name="ms" placeholder="Несколько слов — подробности на встрече"></textarea>
+            </div>
+            <button class="btn solid" type="submit"><span>Отправить</span></button>
+          </form>
+        </div>
+        <div>
+          <h3>Где и когда</h3>
+          <p>Казань, улица Профсоюзная, 19, офис 312<br>Третий этаж, отдельный вход со двора</p>
+          <p>Пн–пт, 10:00–20:00</p>
+          <p><a class="link" href="tel:+79000000000">+7 900 000-00-00</a><br><a class="link" href="mailto:hello@vetrova.demo">hello@vetrova.demo</a></p>
+          <p class="slot">Форма ничего не отправляет: это демонстрация состояний. Адрес, телефон
+            и почта вымышлены — страница тестовая.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bottom">
+  <div class="wrap in">
+    <span>Анна Ветрова — психолог, Казань</span>
+    <span>Демонстрационная страница: имя, цены, адрес и телефон вымышлены</span>
+  </div>
+</footer>
+</div>
+
+<script>
+  document.documentElement.classList.add('js');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const rv = [...document.querySelectorAll('.rv')];
+  if (still) rv.forEach((el) => el.classList.add('is-in'));
+  else {
+    const io = new IntersectionObserver((entries, obs) => entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add('is-in'); obs.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -10% 0px' });
+    rv.forEach((el) => io.observe(el));
+  }
+
+  const bar = document.querySelector('header.top');
+  addEventListener('scroll', () => bar.classList.toggle('stuck', scrollY > 12), { passive: true });
+
+  const marks = [...document.querySelectorAll('.marks li')];
+  const chaps = [...document.querySelectorAll('.chap')];
+  if (marks.length && chaps.length) {
+    const active = new IntersectionObserver((entries) => entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      const n = e.target.dataset.chap;
+      marks.forEach((m) => m.classList.toggle('on', m.dataset.mark === n));
+    }), { rootMargin: '-45% 0px -45% 0px' });
+    chaps.forEach((c) => active.observe(c));
+  }
+
+  (() => {
+    const s = document.querySelector('[data-hero]');
+    const v = s && s.querySelector('.hero__video');
+    if (!s || !v) return;
+    let target = 0, shown = -1, frame = 0;
+    const progress = () => {
+      const run = s.offsetHeight - innerHeight;
+      return run <= 0 ? 0 : Math.min(1, Math.max(0, -s.getBoundingClientRect().top / run));
+    };
+    const draw = () => {
+      frame = 0;
+      const dur = v.duration;
+      if (!Number.isFinite(dur) || dur === 0) return;
+      const next = shown < 0 ? target : shown + (target - shown) * .16;
+      if (Math.abs(next - target) < .002) shown = target;
+      else { shown = next; frame = requestAnimationFrame(draw); }
+      v.currentTime = shown * dur;
+    };
+    const tick = () => {
+      target = progress();
+      if (!still && !frame) frame = requestAnimationFrame(draw);
+    };
+    v.addEventListener('loadeddata', () => { s.classList.add('is-live'); tick(); }, { once: true });
+    fetch(v.dataset.src).then((r) => (r.ok ? r.blob() : Promise.reject(r.status)))
+      .then((b) => { v.src = URL.createObjectURL(b); })
+      .catch(() => { v.src = v.dataset.src; });
+    addEventListener('scroll', tick, { passive: true });
+    addEventListener('resize', tick, { passive: true });
+  })();
+
+  const canvas = document.getElementById('dust');
+  if (canvas && !still) {
+    const ctx = canvas.getContext('2d');
+    let w = 0, h = 0, dots = [], raf = 0;
+    const density = 90;
+    const build = () => {
+      const dpr = Math.min(devicePixelRatio || 1, 2);
+      w = canvas.clientWidth; h = canvas.clientHeight;
+      canvas.width = w * dpr; canvas.height = h * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      dots = Array.from({ length: density }, () => ({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        r: Math.random() * 1.3 + .3,
+        v: Math.random() * .16 + .04,
+        a: Math.random() * .5 + .12,
+      }));
+    };
+    const frame = () => {
+      ctx.clearRect(0, 0, w, h);
+      for (const d of dots) {
+        d.y -= d.v;
+        if (d.y < -4) { d.y = h + 4; d.x = Math.random() * w; }
+        ctx.beginPath();
+        ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(156,195,255,' + d.a + ')';
+        ctx.fill();
+      }
+      raf = requestAnimationFrame(frame);
+    };
+    build();
+    frame();
+    addEventListener('resize', build, { passive: true });
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) cancelAnimationFrame(raf);
+      else raf = requestAnimationFrame(frame);
+    });
+  }
+</script>
+
+<script src="lib/three.min.js"></script>
+<script>
+(() => {
+const story = document.querySelector('.story');
+const gl = document.getElementById('stage3d');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (story && gl && window.THREE) {
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas: gl, alpha: true, antialias: false, powerPreference: 'high-performance' });
+  } catch { renderer = null; }
+
+  if (renderer) {
+    const COUNT = innerWidth < 760 ? 9000 : 24000;
+    const rand = (() => { let s = 20260812; return () => ((s = (s * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff); })();
+
+    const chaos = (out) => {
+      for (let i = 0; i < COUNT; i++) {
+        const r = 1.2 + rand() * 2.6;
+        const t = rand() * Math.PI * 2;
+        const u = rand() * 2 - 1;
+        const s = Math.sqrt(1 - u * u);
+        out[i * 3] = Math.cos(t) * s * r * 1.5;
+        out[i * 3 + 1] = u * r * 0.9;
+        out[i * 3 + 2] = Math.sin(t) * s * r * 1.5;
+      }
+    };
+    const sphere = (out) => {
+      const golden = Math.PI * (3 - Math.sqrt(5));
+      for (let i = 0; i < COUNT; i++) {
+        const y = 1 - (i / (COUNT - 1)) * 2;
+        const r = Math.sqrt(1 - y * y);
+        const th = golden * i;
+        const j = 1 + (rand() - .5) * .06;
+        out[i * 3] = Math.cos(th) * r * 1.75 * j;
+        out[i * 3 + 1] = y * 1.75 * j;
+        out[i * 3 + 2] = Math.sin(th) * r * 1.75 * j;
+      }
+    };
+    const pair = (out) => {
+      for (let i = 0; i < COUNT; i++) {
+        const bridge = i % 5 === 0;
+        if (bridge) {
+          const t = rand();
+          const x = -1.7 + t * 3.4;
+          const fall = Math.sin(t * Math.PI);
+          out[i * 3] = x;
+          out[i * 3 + 1] = (rand() - .5) * .3 * fall + fall * .25;
+          out[i * 3 + 2] = (rand() - .5) * .3 * fall;
+        } else {
+          const side = i % 2 === 0 ? -1.7 : 1.7;
+          const t = rand() * Math.PI * 2;
+          const u = rand() * 2 - 1;
+          const s = Math.sqrt(1 - u * u);
+          out[i * 3] = side + Math.cos(t) * s * .82;
+          out[i * 3 + 1] = u * .82;
+          out[i * 3 + 2] = Math.sin(t) * s * .82;
+        }
+      }
+    };
+    const lattice = (out) => {
+      const geo = new THREE.IcosahedronGeometry(1.95, 1);
+      const pos = geo.attributes.position.array;
+      const tris = pos.length / 9;
+      for (let i = 0; i < COUNT; i++) {
+        const t = Math.floor(rand() * tris) * 9;
+        const e = Math.floor(rand() * 3);
+        const a = t + e * 3;
+        const b = t + ((e + 1) % 3) * 3;
+        const k = rand();
+        const j = (rand() - .5) * .035;
+        out[i * 3] = pos[a] + (pos[b] - pos[a]) * k + j;
+        out[i * 3 + 1] = pos[a + 1] + (pos[b + 1] - pos[a + 1]) * k + j;
+        out[i * 3 + 2] = pos[a + 2] + (pos[b + 2] - pos[a + 2]) * k + j;
+      }
+      geo.dispose();
+    };
+    const opening = (out) => {
+      for (let i = 0; i < COUNT; i++) {
+        const t = rand();
+        const turns = 3.4;
+        const a = t * Math.PI * 2 * turns;
+        const r = .85 + t * 1.25;
+        out[i * 3] = Math.cos(a) * r;
+        out[i * 3 + 1] = (t - .5) * 1.5 + (rand() - .5) * .1;
+        out[i * 3 + 2] = Math.sin(a) * r;
+      }
+    };
+
+    const forms = [chaos, sphere, pair, lattice, opening].map((fn) => {
+      const arr = new Float32Array(COUNT * 3);
+      fn(arr);
+      return arr;
+    });
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(52, 1, .1, 100);
+    const geometry = new THREE.BufferGeometry();
+    const live = new Float32Array(forms[0]);
+    const colors = new Float32Array(COUNT * 3);
+    const cold = new THREE.Color('#9CC3FF');
+    const warm = new THREE.Color('#FF5E4D');
+    for (let i = 0; i < COUNT; i++) {
+      const c = rand() < .09 ? warm : cold;
+      colors[i * 3] = c.r; colors[i * 3 + 1] = c.g; colors[i * 3 + 2] = c.b;
+    }
+    geometry.setAttribute('position', new THREE.BufferAttribute(live, 3));
+    geometry.setAttribute('color', new THREE.BufferAttribute(colors, 3));
+    const sprite = (() => {
+      const c = document.createElement('canvas');
+      c.width = c.height = 64;
+      const x = c.getContext('2d');
+      const g = x.createRadialGradient(32, 32, 0, 32, 32, 32);
+      g.addColorStop(0, 'rgba(255,255,255,1)');
+      g.addColorStop(.35, 'rgba(255,255,255,.85)');
+      g.addColorStop(1, 'rgba(255,255,255,0)');
+      x.fillStyle = g;
+      x.fillRect(0, 0, 64, 64);
+      const t = new THREE.CanvasTexture(c);
+      t.needsUpdate = true;
+      return t;
+    })();
+
+    const points = new THREE.Points(geometry, new THREE.PointsMaterial({
+      size: .022, sizeAttenuation: true, vertexColors: true, map: sprite,
+      transparent: true, opacity: .9, depthWrite: false, blending: THREE.AdditiveBlending,
+    }));
+    scene.add(points);
+
+    const size = () => {
+      const w = gl.clientWidth || 1;
+      const h = gl.clientHeight || 1;
+      renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
+      renderer.setSize(w, h, false);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+    };
+
+    const ease = (t) => t * t * (3 - 2 * t);
+    const progress = () => {
+      const run = story.offsetHeight - innerHeight;
+      return run <= 0 ? 0 : Math.min(1, Math.max(0, -story.getBoundingClientRect().top / run));
+    };
+
+    let shown = 0, aim = 0, pointerX = 0, pointerY = 0, camX = 0, camY = 0, visible = false, frame = 0;
+
+    const shape = (p) => {
+      const seg = Math.min(3.9999, p * 4);
+      const i0 = Math.floor(seg);
+      const k = ease(seg - i0);
+      const a = forms[i0];
+      const b = forms[i0 + 1];
+      for (let i = 0; i < COUNT * 3; i++) live[i] = a[i] + (b[i] - a[i]) * k;
+      geometry.attributes.position.needsUpdate = true;
+    };
+
+    const render = () => {
+      aim = progress();
+      shown += (aim - shown) * .09;
+      shape(shown);
+      camX += (pointerX * .5 - camX) * .05;
+      camY += (pointerY * .35 - camY) * .05;
+      camera.position.set(camX, camY, 5.4 - shown * .7);
+      camera.lookAt(0, 0, 0);
+      points.rotation.y += still ? 0 : .0013;
+      points.rotation.x = shown * .5 - .18;
+      renderer.render(scene, camera);
+      frame = visible && !still ? requestAnimationFrame(render) : 0;
+    };
+
+    size();
+    story.classList.add('has3d');
+    addEventListener('resize', () => { size(); if (!frame) render(); }, { passive: true });
+    addEventListener('pointermove', (e) => {
+      pointerX = (e.clientX / innerWidth) * 2 - 1;
+      pointerY = -((e.clientY / innerHeight) * 2 - 1);
+    }, { passive: true });
+
+    new IntersectionObserver((entries) => entries.forEach((e) => {
+      visible = e.isIntersecting;
+      if (visible && !frame && !still) frame = requestAnimationFrame(render);
+    }), { rootMargin: '200px' }).observe(story);
+
+    shown = progress();
+    render();
+  }
+}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Имя Фамилия] — психолог, [город] · вариант 6</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"[Имя Фамилия] — психолог","areaServed":"[город]","telephone":"[телефон]"}
+</script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  :root {
+    --cream: #FFF6E9; --ink: #24303B; --mute: #6B7B8A;
+    --tang: #FF8A3D; --mint: #34C8A0; --sky: #4E9CF5; --peach: #FFD9B8; --plum: #7A5CD6;
+    --ease: cubic-bezier(.34,1.4,.64,1); --dur: .5s;
+  }
+  body::after {
+    content: ''; position: fixed; inset: 0; z-index: 70; pointer-events: none; opacity: .34;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.14'/%3E%3C/svg%3E");
+    mix-blend-mode: multiply;
+  }
+  body { margin: 0; color: var(--ink);
+    background:
+      radial-gradient(900px 600px at 86% -6%, rgba(255,138,61,.16), transparent 62%),
+      radial-gradient(720px 520px at -6% 46%, rgba(52,200,160,.13), transparent 60%),
+      var(--cream);
+    font-family: 'Nunito', system-ui, sans-serif; font-size: 17px; line-height: 1.65; overflow-x: hidden; }
+  img, svg { display: block; max-width: 100%; }
+  h1, h2, h3 { font-family: 'Comfortaa', cursive; font-weight: 700; letter-spacing: -.01em; margin: 0 0 16px; }
+  h2 { font-size: clamp(28px, 4vw, 52px); line-height: 1.12; }
+  h3 { font-size: 21px; }
+  p { margin: 0 0 16px; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 40px; position: relative; z-index: 2; }
+  .caps { font-family: 'Comfortaa', cursive; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--mute); }
+  .lead { color: var(--mute); max-width: 52ch; }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px; cursor: pointer; font-family: 'Comfortaa', cursive;
+    font-size: 16px; font-weight: 700; text-decoration: none; border: 0; color: #fff;
+    background: var(--tang); border-radius: 999px; padding: 17px 34px;
+    box-shadow: 0 10px 0 #D96A22, 0 20px 34px rgba(217,106,34,.3);
+    transition: transform .16s var(--ease), box-shadow .16s var(--ease);
+  }
+  .btn:active { transform: translateY(7px); box-shadow: 0 3px 0 #D96A22, 0 8px 16px rgba(217,106,34,.28); }
+  .btn.mint { background: var(--mint); box-shadow: 0 10px 0 #23A17E, 0 20px 34px rgba(35,161,126,.28); }
+  .btn.mint:active { box-shadow: 0 3px 0 #23A17E; }
+  .btn.line { background: #fff; color: var(--ink); box-shadow: 0 10px 0 #EADFCF, 0 20px 30px rgba(36,48,59,.12); }
+  .btn.line:active { box-shadow: 0 3px 0 #EADFCF; }
+
+  .js .rv { opacity: 0; transform: translateY(26px); transition: opacity .8s var(--ease), transform .8s var(--ease); transition-delay: calc(var(--i,0) * 90ms); }
+  .js .rv.is-in { opacity: 1; transform: none; }
+
+  header { position: sticky; top: 0; z-index: 40; background: rgba(255,246,233,.92); backdrop-filter: blur(8px); }
+  header .in { display: flex; align-items: center; gap: 26px; padding: 16px 40px; }
+  header .brand { font-family: 'Comfortaa', cursive; font-weight: 700; font-size: 18px; }
+  header nav { margin-left: auto; display: flex; gap: 24px; }
+  header nav a { color: var(--mute); text-decoration: none; font-weight: 600; font-size: 15px; }
+  header nav a:hover { color: var(--tang); }
+  header .btn { padding: 12px 24px; font-size: 15px; box-shadow: 0 7px 0 #D96A22; }
+
+  .hero { padding: 40px 0 70px; position: relative; }
+  .hero .grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 48px; align-items: center; }
+  .hero h1 { font-size: clamp(36px, 5.2vw, 74px); line-height: 1.04; }
+  .hero h1 span { color: var(--tang); }
+  .hero .acts { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
+  .scene { position: relative; }
+  .scene svg { width: 100%; height: auto; overflow: visible; }
+
+  .g-body { animation: breathe 3.2s ease-in-out infinite alternate; transform-origin: 150px 250px; }
+  @keyframes breathe { to { transform: scaleY(1.018) translateY(-1.6px); } }
+  
+  .g-head { animation: nod 4.7s ease-in-out infinite alternate; animation-delay: .14s; transform-origin: 150px 150px; }
+  @keyframes nod { to { transform: rotate(2.2deg) translateY(-2px); } }
+  
+  .g-arm { animation: arm 2.9s ease-in-out infinite alternate; transform-origin: 118px 232px; }
+  @keyframes arm { to { transform: rotate(-3.4deg); } }
+  
+  .g-eyes { animation: blink 6.3s infinite; transform-origin: 150px 146px; }
+  @keyframes blink { 0%, 95.9% { transform: scaleY(1); } 96.5%, 98.6% { transform: scaleY(.08); } 99.2%, 100% { transform: scaleY(1); } }
+  
+  .steam path { stroke: #B9C6D1; stroke-width: 3; stroke-linecap: round; fill: none; opacity: 0; }
+  .steam path:nth-child(1) { animation: rise 3.1s ease-out infinite; }
+  .steam path:nth-child(2) { animation: rise 3.9s ease-out .5s infinite; }
+  .steam path:nth-child(3) { animation: rise 3.4s ease-out 1.1s infinite; }
+  .steam path:nth-child(4) { animation: rise 4.3s ease-out 1.7s infinite; }
+  @keyframes rise { 0% { opacity: 0; transform: translateY(6px) scaleX(.9); } 22% { opacity: .85; } 100% { opacity: 0; transform: translateY(-26px) scaleX(1.15); } }
+  
+  .leafA { animation: sway 5.1s ease-in-out infinite alternate; transform-origin: 470px 330px; }
+  .leafB { animation: sway 3.7s ease-in-out infinite alternate-reverse; transform-origin: 470px 330px; }
+  .leafC { animation: sway 6.4s ease-in-out infinite alternate; transform-origin: 470px 330px; }
+  @keyframes sway { to { transform: rotate(3.4deg); } }
+  
+  .lampglow { animation: glow 7.3s ease-in-out infinite alternate; transform-origin: 62px 96px; }
+  @keyframes glow { from { opacity: .28; } to { opacity: .6; } }
+  
+  .scene:hover .g-head { animation-duration: 2.6s; }
+  .scene:hover .g-eyes { animation-duration: 2.2s; }
+
+  .float { position: absolute; opacity: .8; }
+  .float.f1 { left: -30px; top: 10%; width: 46px; height: 46px; border-radius: 50%; background: var(--peach); animation: bob 6.2s ease-in-out infinite alternate; }
+  .float.f2 { right: 4%; top: -14px; width: 26px; height: 26px; border-radius: 50%; background: var(--mint); animation: bob 4.8s ease-in-out infinite alternate-reverse; }
+  .float.f3 { left: 6%; bottom: 2%; width: 34px; height: 34px; border-radius: 12px; background: var(--sky); animation: bob 7.4s ease-in-out infinite alternate; }
+  @keyframes bob { to { transform: translateY(-18px) rotate(9deg); } }
+
+  .wave { display: block; width: 100%; height: 70px; }
+  .wave path { fill: #fff; }
+
+  .topics { background: #fff; padding: 70px 0 90px; }
+  .topics .deck { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 38px; }
+  .topics .card {
+    background: var(--cream); border-radius: 26px; padding: 32px 28px 30px; position: relative;
+    box-shadow: 0 14px 0 rgba(36,48,59,.06);
+    transition: transform var(--dur) var(--ease);
+  }
+  .topics .card:hover { transform: translateY(-8px); }
+  .topics .card .mini { width: 92px; height: 92px; margin-bottom: 18px; }
+  .topics .card p { margin: 0; color: var(--mute); font-size: 15px; }
+  
+  .mini .m-pulse { animation: mpulse 2.7s ease-in-out infinite alternate; transform-origin: 46px 46px; }
+  @keyframes mpulse { to { transform: scale(1.08); } }
+  .mini .m-swing { animation: mswing 3.3s ease-in-out infinite alternate; transform-origin: 46px 20px; }
+  @keyframes mswing { to { transform: rotate(9deg); } }
+  .mini .m-drop { animation: mdrop 2.4s ease-in infinite; }
+  @keyframes mdrop { 0% { transform: translateY(-10px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(16px); opacity: 0; } }
+
+  .flow { padding: 80px 0 90px; }
+  .flow .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 40px; }
+  .flow .step { text-align: center; }
+  .flow .step .circle {
+    width: 84px; height: 84px; border-radius: 50%; margin: 0 auto 18px; display: grid; place-items: center;
+    font-family: 'Comfortaa', cursive; font-weight: 700; font-size: 24px; color: #fff;
+    box-shadow: 0 12px 0 rgba(36,48,59,.10);
+    animation: hop 4.6s ease-in-out infinite alternate;
+  }
+  .flow .step:nth-child(1) .circle { background: var(--tang); animation-duration: 4.6s; }
+  .flow .step:nth-child(2) .circle { background: var(--mint); animation-duration: 5.3s; }
+  .flow .step:nth-child(3) .circle { background: var(--sky); animation-duration: 6.1s; }
+  .flow .step:nth-child(4) .circle { background: var(--plum); animation-duration: 5.7s; }
+  @keyframes hop { to { transform: translateY(-9px); } }
+  .flow .step p { color: var(--mute); font-size: 15px; margin: 0; }
+
+  .plans { background: #fff; padding: 80px 0 90px; }
+  .plans .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 38px; }
+  .plans .p { background: var(--cream); border-radius: 26px; padding: 34px 30px; display: flex; flex-direction: column; text-align: center; box-shadow: 0 14px 0 rgba(36,48,59,.06); }
+  .plans .p .price { font-family: 'Comfortaa', cursive; font-weight: 700; font-size: 40px; margin: 12px 0 4px; color: var(--tang); }
+  .plans .p ul { list-style: none; padding: 0; margin: 20px 0 26px; color: var(--mute); font-size: 15px; }
+  .plans .p li { padding: 8px 0; }
+  .plans .p .btn { justify-content: center; margin-top: auto; }
+
+  .faq { padding: 80px 0 90px; }
+  .faq details { background: #fff; border-radius: 22px; margin-bottom: 12px; box-shadow: 0 10px 0 rgba(36,48,59,.05); }
+  .faq summary { list-style: none; cursor: pointer; padding: 22px 26px; display: flex; gap: 16px; align-items: center; font-family: 'Comfortaa', cursive; font-weight: 700; font-size: 18px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary i { margin-left: auto; font-style: normal; color: var(--tang); font-size: 24px; transition: transform var(--dur) var(--ease); }
+  .faq details[open] summary i { transform: rotate(45deg); }
+  .faq .body { padding: 0 26px 24px; color: var(--mute); max-width: 64ch; }
+
+  .book { padding: 20px 0 100px; }
+  .book .box { background: #fff; border-radius: 34px; padding: 44px; display: grid; grid-template-columns: 1fr 1fr; gap: 44px; box-shadow: 0 18px 0 rgba(36,48,59,.06); }
+  .book label { display: block; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--mute); margin-bottom: 8px; }
+  .book input, .book select {
+    width: 100%; font-family: inherit; font-size: 16px; color: var(--ink); background: var(--cream);
+    border: 2px solid transparent; border-radius: 16px; padding: 14px 18px;
+    transition: border-color var(--dur) var(--ease);
+  }
+  .book input:focus, .book select:focus { outline: none; border-color: var(--mint); }
+  .book .field { margin-bottom: 14px; }
+  .book .status { min-height: 22px; font-size: 14px; color: var(--tang); font-weight: 600; }
+
+  footer { padding: 30px 0 60px; color: var(--mute); font-size: 14px; }
+  footer .in { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+
+  @media (max-width: 960px) {
+    .wrap { padding: 0 20px; }
+    .hero .grid, .book .box { grid-template-columns: 1fr; }
+    .topics .deck, .plans .row { grid-template-columns: 1fr; }
+    .flow .steps { grid-template-columns: 1fr 1fr; }
+    header nav { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .js .rv { opacity: 1; transform: none; }
+    .steam path { opacity: .5; }
+  }
+  @media print { header { display: none; } body { background: #fff; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="in">
+    <span class="brand">[Имя Фамилия]</span>
+    <nav><a href="#topics">Запросы</a><a href="#flow">Как проходит</a><a href="#plans">Цены</a><a href="#faq">Вопросы</a></nav>
+    <a class="btn" href="#book">Записаться</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="caps rv">психолог · [город] · очно и онлайн</p>
+        <h1 class="rv" style="--i:1">Здесь <span>дышится</span><br>ровнее</h1>
+        <p class="lead rv" style="--i:2">Подводку пишет сам психолог: как он работает и с чем к нему
+           приходят. Пока текста нет — здесь плейсхолдер, а не выдуманная фраза.</p>
+        <div class="acts rv" style="--i:3">
+          <a class="btn" href="#book">Записаться на встречу</a>
+          <a class="btn line" href="#flow">Как проходит</a>
+        </div>
+      </div>
+
+      <div class="scene rv" style="--i:2">
+        <span class="float f1" aria-hidden="true"></span>
+        <span class="float f2" aria-hidden="true"></span>
+        <span class="float f3" aria-hidden="true"></span>
+        <svg viewBox="0 0 560 420" role="img" aria-label="Рисованная сцена: человек сидит в кресле с чашкой, рядом растение и лампа">
+          
+          <ellipse cx="290" cy="360" rx="240" ry="34" fill="#F0E4D2"/>
+          <circle cx="300" cy="180" r="150" fill="#FFE9D2" opacity=".55"/>
+
+          <g>
+            <path d="M62 40 L62 96" stroke="#24303B" stroke-width="5" stroke-linecap="round"/>
+            <path d="M34 96 L90 96 L74 128 L50 128 Z" fill="#FFB870" stroke="#24303B" stroke-width="4" stroke-linejoin="round"/>
+            <ellipse class="lampglow" cx="62" cy="170" rx="66" ry="52" fill="#FFD79A"/>
+          </g>
+
+          <g>
+            <path d="M446 396 L494 396 L486 330 L454 330 Z" fill="#E8C9A6" stroke="#24303B" stroke-width="4" stroke-linejoin="round"/>
+            <path class="leafA" d="M470 330 C470 288 440 268 424 256 C430 292 444 316 470 330Z" fill="#34C8A0" stroke="#24303B" stroke-width="4" stroke-linejoin="round"/>
+            <path class="leafB" d="M470 330 C470 282 500 258 520 246 C514 288 498 314 470 330Z" fill="#2FB893" stroke="#24303B" stroke-width="4" stroke-linejoin="round"/>
+            <path class="leafC" d="M470 330 C470 296 468 262 466 232" stroke="#24303B" stroke-width="4" stroke-linecap="round" fill="none"/>
+          </g>
+
+          <path d="M92 396 L92 300 C92 268 116 250 150 250 L226 250 C260 250 284 268 284 300 L284 396 Z" fill="#FFB6A0" stroke="#24303B" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M92 330 C64 330 56 350 56 366 C56 384 70 396 92 396" fill="#FF9D82" stroke="#24303B" stroke-width="5"/>
+          <path d="M284 330 C312 330 320 350 320 366 C320 384 306 396 284 396" fill="#FF9D82" stroke="#24303B" stroke-width="5"/>
+
+          <g class="g-body">
+            <path d="M126 300 C126 254 152 232 188 232 C224 232 250 254 250 300 L250 340 L126 340 Z" fill="#7A5CD6" stroke="#24303B" stroke-width="5" stroke-linejoin="round"/>
+            <g class="g-arm">
+              <path d="M132 262 C112 278 108 300 116 320" stroke="#24303B" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <rect x="92" y="308" width="46" height="34" rx="9" fill="#fff" stroke="#24303B" stroke-width="5"/>
+              <path d="M138 316 C152 316 152 336 138 336" stroke="#24303B" stroke-width="5" fill="none"/>
+              <g class="steam" transform="translate(0,-6)">
+                <path d="M104 300 C100 290 110 284 106 274"/>
+                <path d="M116 300 C112 288 122 282 118 270"/>
+                <path d="M128 302 C124 292 134 286 130 276"/>
+                <path d="M110 304 C106 296 116 290 112 282"/>
+              </g>
+            </g>
+            <g class="g-head">
+              <circle cx="188" cy="176" r="46" fill="#FFD9B8" stroke="#24303B" stroke-width="5"/>
+              <path d="M144 168 C146 132 176 118 200 122 C224 126 236 146 232 170 C222 156 200 148 178 152 C160 155 150 160 144 168Z" fill="#3B2E5A" stroke="#24303B" stroke-width="4" stroke-linejoin="round"/>
+              <g class="g-eyes">
+                <circle cx="172" cy="180" r="5" fill="#24303B"/>
+                <circle cx="204" cy="180" r="5" fill="#24303B"/>
+              </g>
+              <path d="M178 198 C186 205 196 205 202 198" stroke="#24303B" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+              <circle cx="158" cy="194" r="7" fill="#FFA98A" opacity=".65"/>
+              <circle cx="216" cy="194" r="7" fill="#FFA98A" opacity=".65"/>
+            </g>
+          </g>
+
+          <path d="M126 340 L250 340 L250 372 C214 384 162 384 126 372 Z" fill="#FFE08A" stroke="#24303B" stroke-width="5" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 40 C240 0 480 70 720 44 C960 18 1200 62 1440 30 L1440 70 L0 70 Z"/>
+</svg>
+
+<section class="topics" id="topics">
+  <div class="wrap">
+    <p class="caps rv">запросы</p>
+    <h2 class="rv" style="--i:1">С чем ко мне приходят</h2>
+    <p class="lead rv" style="--i:2">В каждой карточке живёт своя маленькая сцена — они не замирают.</p>
+    <div class="deck">
+      <div class="card rv" style="--i:0">
+        <svg class="mini" viewBox="0 0 92 92" aria-hidden="true">
+          <g class="m-pulse"><circle cx="46" cy="46" r="26" fill="#FFD9B8" stroke="#24303B" stroke-width="4"/></g>
+          <path d="M34 46 C40 36 52 36 58 46 C52 58 40 58 34 46Z" fill="#FF8A3D" stroke="#24303B" stroke-width="4" stroke-linejoin="round"/>
+        </svg>
+        <h3>[Запрос первый]</h3><p>[как это звучит у человека, который приходит]</p>
+      </div>
+      <div class="card rv" style="--i:1">
+        <svg class="mini" viewBox="0 0 92 92" aria-hidden="true">
+          <path d="M46 20 L46 46" stroke="#24303B" stroke-width="4" stroke-linecap="round"/>
+          <g class="m-swing"><rect x="26" y="46" width="40" height="30" rx="9" fill="#34C8A0" stroke="#24303B" stroke-width="4"/></g>
+        </svg>
+        <h3>[Запрос второй]</h3><p>[как это звучит у человека, который приходит]</p>
+      </div>
+      <div class="card rv" style="--i:2">
+        <svg class="mini" viewBox="0 0 92 92" aria-hidden="true">
+          <path d="M22 60 C22 44 34 34 46 34 C58 34 70 44 70 60Z" fill="#4E9CF5" stroke="#24303B" stroke-width="4" stroke-linejoin="round"/>
+          <circle class="m-drop" cx="46" cy="60" r="5" fill="#4E9CF5"/>
+        </svg>
+        <h3>[Запрос третий]</h3><p>[как это звучит у человека, который приходит]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <p class="caps rv">как проходит</p>
+    <h2 class="rv" style="--i:1">Четыре шага</h2>
+    <div class="steps">
+      <div class="step rv" style="--i:0"><div class="circle">1</div><h3>Заявка</h3><p>Вы оставляете контакт, в ответ приходит свободное время.</p></div>
+      <div class="step rv" style="--i:1"><div class="circle">2</div><h3>Первая встреча</h3><p>[что происходит на первой встрече]</p></div>
+      <div class="step rv" style="--i:2"><div class="circle">3</div><h3>Регулярно</h3><p>[частота и формат встреч]</p></div>
+      <div class="step rv" style="--i:3"><div class="circle">4</div><h3>Завершение</h3><p>[как заканчивается работа]</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="plans" id="plans">
+  <div class="wrap">
+    <p class="caps rv">форматы</p>
+    <h2 class="rv" style="--i:1">Встречи и стоимость</h2>
+    <div class="row">
+      <div class="p rv" style="--i:0"><h3>Онлайн</h3><div class="price">[цена]</div><span class="caps">встреча [N] минут</span><ul><li>[что входит]</li><li>[что входит]</li><li>[что входит]</li></ul><a class="btn line" href="#book">Записаться</a></div>
+      <div class="p rv" style="--i:1"><h3>Очно</h3><div class="price">[цена]</div><span class="caps">[адрес кабинета]</span><ul><li>[что входит]</li><li>[что входит]</li><li>[что входит]</li></ul><a class="btn" href="#book">Записаться</a></div>
+      <div class="p rv" style="--i:2"><h3>Пара</h3><div class="price">[цена]</div><span class="caps">встреча [N] минут</span><ul><li>[что входит]</li><li>[что входит]</li><li>[что входит]</li></ul><a class="btn mint" href="#book">Записаться</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap" style="max-width:900px">
+    <p class="caps rv">вопросы</p>
+    <h2 class="rv" style="--i:1">Что обычно спрашивают</h2>
+    <details open><summary>Сколько длится встреча? <i>+</i></summary><div class="body">[ответ психолога]</div></details>
+    <details><summary>Как понять, что подходит именно этот специалист? <i>+</i></summary><div class="body">[ответ психолога]</div></details>
+    <details><summary>Что если я не смогу прийти? <i>+</i></summary><div class="body">[правила переноса]</div></details>
+    <details><summary>Всё сказанное останется между нами? <i>+</i></summary><div class="body">[ответ о конфиденциальности]</div></details>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="box rv">
+      <div>
+        <p class="caps">запись</p>
+        <h2>Договоримся о времени</h2>
+        <p class="lead">Ответ приходит в течение [срок]. Нужны только имя и способ связи.</p>
+        <form id="form">
+          <div class="field"><label for="nm">Как к вам обращаться</label><input id="nm" type="text" placeholder="[имя]" required></div>
+          <div class="field"><label for="ct">Телефон или почта</label><input id="ct" type="text" placeholder="[способ связи]" required></div>
+          <div class="field"><label for="fm">Формат</label><select id="fm"><option>Онлайн</option><option>Очно</option><option>Пока не решил</option></select></div>
+          <p class="status" id="status" role="status"></p>
+          <button class="btn" type="submit">Отправить</button>
+        </form>
+      </div>
+      <aside>
+        <p class="caps">контакты</p>
+        <p>[телефон]<br>[почта]<br>[мессенджер]</p>
+        <p class="caps" style="margin-top:24px">кабинет</p>
+        <p>[город], [адрес]<br>[как найти]</p>
+        <p class="caps" style="margin-top:24px">часы</p>
+        <p>[дни и время приёма]</p>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap in">
+    <span>[Имя Фамилия] — психолог, [город]</span>
+    <span>[год] · [согласие на обработку данных]</span>
+  </div>
+</footer>
+
+<script>
+  document.documentElement.classList.add('js');
+  const io = new IntersectionObserver((es, o) => es.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add('is-in'); o.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('.rv').forEach((el) => io.observe(el));
+
+  const form = document.getElementById('form');
+  const status = document.getElementById('status');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const nm = document.getElementById('nm'), ct = document.getElementById('ct');
+    if (!nm.value.trim() || !ct.value.trim()) {
+      status.textContent = 'Заполните имя и способ связи.';
+      (nm.value.trim() ? ct : nm).focus(); return;
+    }
+    status.textContent = 'Отправляем…';
+    setTimeout(() => { status.textContent = 'Заявка ушла. Отправка ещё не подключена — это демонстрация формы.'; }, 700);
+  });
+</script>
+</body>
+</html>

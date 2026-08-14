@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Имя Фамилия] — психолог, [город] · вариант 4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@200;400;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"[Имя Фамилия] — психолог","areaServed":"[город]","telephone":"[телефон]"}
+</script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  :root {
+    --bg: #070A12; --ink: #EEF1FA; --dim: #98A0B8;
+    --v1: #6D5BFF; --v2: #22D3EE; --v3: #FF7AB8;
+    --glass: rgba(255,255,255,.07); --edge: rgba(255,255,255,.16);
+    --ease: cubic-bezier(.16,1,.3,1); --dur: .8s;
+  }
+  body { margin: 0; color: var(--ink);
+    background:
+      radial-gradient(1000px 700px at 78% -10%, rgba(109,91,255,.20), transparent 62%),
+      radial-gradient(900px 620px at 8% 46%, rgba(34,211,238,.14), transparent 60%),
+      var(--bg);
+    font-family: 'Sora', system-ui, sans-serif; font-weight: 200; font-size: 17px; line-height: 1.7; overflow-x: hidden; }
+  img { display: block; max-width: 100%; }
+  h1, h2, h3 { font-weight: 600; letter-spacing: -.035em; margin: 0 0 18px; }
+  h2 { font-size: clamp(30px, 4.2vw, 58px); line-height: 1.04; }
+  h3 { font-size: 20px; letter-spacing: -.02em; }
+  em.s { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; letter-spacing: -.01em; }
+  p { margin: 0 0 16px; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 40px; position: relative; z-index: 2; }
+  .caps { font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: var(--dim); }
+  .lead { color: var(--dim); max-width: 52ch; }
+
+  .bgfx { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+  .bgfx .orb { position: absolute; border-radius: 50%; filter: blur(90px); opacity: .58; }
+  .bgfx .o1 { width: 46vw; height: 46vw; background: var(--v1); left: -8vw; top: -6vw; animation: drift1 26s ease-in-out infinite alternate; }
+  .bgfx .o2 { width: 38vw; height: 38vw; background: var(--v2); right: -6vw; top: 22vh; animation: drift2 32s ease-in-out infinite alternate; }
+  .bgfx .o3 { width: 40vw; height: 40vw; background: var(--v3); left: 24vw; bottom: -14vw; animation: drift3 28s ease-in-out infinite alternate; }
+  @keyframes drift1 { to { transform: translate3d(8vw, 6vh, 0) scale(1.15); } }
+  @keyframes drift2 { to { transform: translate3d(-7vw, -5vh, 0) scale(1.2); } }
+  @keyframes drift3 { to { transform: translate3d(5vw, -8vh, 0) scale(1.1); } }
+  canvas.dust { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
+  .grain { position: fixed; inset: 0; z-index: 1; pointer-events: none; opacity: .5;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E"); }
+
+  .glass {
+    background: var(--glass); border: 1px solid var(--edge); border-radius: 26px;
+    backdrop-filter: blur(26px) saturate(1.5); -webkit-backdrop-filter: blur(26px) saturate(1.5);
+    box-shadow: 0 40px 90px rgba(3,6,18,.55), inset 0 1px 0 rgba(255,255,255,.28);
+  }
+
+  header { position: sticky; top: 18px; z-index: 40; }
+  header .in {
+    width: max-content; max-width: calc(100% - 40px); margin: 0 auto; display: flex; align-items: center; gap: 26px;
+    padding: 10px 12px 10px 24px; border-radius: 999px;
+  }
+  header .brand { font-weight: 600; font-size: 16px; letter-spacing: -.02em; }
+  header nav { display: flex; gap: 20px; }
+  header nav a { color: var(--dim); text-decoration: none; font-size: 14px; }
+  header nav a:hover { color: var(--ink); }
+  .btn {
+    display: inline-flex; align-items: center; gap: 12px; cursor: pointer; font-family: inherit;
+    font-size: 15px; font-weight: 400; text-decoration: none; border: 0;
+    background: var(--ink); color: #0A0D18; border-radius: 999px; padding: 13px 12px 13px 26px;
+    transform: translate(var(--dx, 0), var(--dy, 0)); transition: transform .5s var(--ease), box-shadow .5s var(--ease);
+    box-shadow: 0 14px 40px rgba(109,91,255,.35);
+  }
+  .btn i { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: rgba(10,13,24,.12); font-style: normal; transition: transform .5s var(--ease); }
+  .btn:hover i { transform: translate(3px, -3px); }
+  .btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--edge); padding: 13px 26px; box-shadow: none; }
+  .btn.ghost:hover { background: rgba(255,255,255,.08); }
+
+  .js .rv { opacity: 0; transform: translateY(30px); filter: blur(6px); transition: opacity 1s var(--ease), transform 1s var(--ease), filter 1s var(--ease); transition-delay: calc(var(--i,0) * 90ms); }
+  .js .rv.is-in { opacity: 1; transform: none; filter: none; }
+
+  .hero { padding: 90px 0 120px; position: relative; }
+  .hero h1 { font-size: clamp(42px, 6.6vw, 96px); line-height: .98; font-weight: 200; }
+  .hero h1 b { font-weight: 600; }
+  .hero .panelrow { display: grid; grid-template-columns: 1.15fr .85fr; gap: 26px; align-items: start; margin-top: 44px; }
+  .hero .p-main { padding: 38px 36px 34px; }
+  .hero .p-side { padding: 30px 30px 26px; margin-top: 54px; }
+  .hero .stat { display: flex; gap: 34px; flex-wrap: wrap; margin-top: 26px; }
+  .hero .stat b { display: block; font-size: 30px; font-weight: 600; letter-spacing: -.03em; }
+  .hero .stat span { font-size: 12px; color: var(--dim); }
+  .hero .acts { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
+
+  .cards { padding: 30px 0 110px; }
+  .deck { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; perspective: 1200px; margin-top: 40px; }
+  .tilt {
+    padding: 32px 28px 34px; transform-style: preserve-3d;
+    transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateZ(0);
+    transition: transform .5s var(--ease), box-shadow .5s var(--ease);
+  }
+  .tilt .lift { transform: translateZ(46px); }
+  .tilt .num {
+    width: 54px; height: 54px; border-radius: 18px; display: grid; place-items: center; margin-bottom: 20px;
+    background: linear-gradient(140deg, rgba(109,91,255,.7), rgba(34,211,238,.55)); font-weight: 600;
+    box-shadow: 0 16px 34px rgba(109,91,255,.4);
+  }
+  .tilt p { margin: 0; color: var(--dim); font-size: 15px; }
+
+  .flow { padding: 0 0 120px; }
+  .flow .scene { position: relative; padding: 70px 0; }
+  .flow .layer { position: absolute; border-radius: 40px; opacity: .5; }
+  .flow .l1 { inset: 0 8% 0 8%; background: linear-gradient(160deg, rgba(109,91,255,.22), transparent 60%); animation: par1 linear both; }
+  .flow .l2 { inset: 6% 16% 6% 16%; background: linear-gradient(200deg, rgba(34,211,238,.18), transparent 60%); animation: par2 linear both; }
+  .flow .l1, .flow .l2 { animation-timeline: view(); animation-range: entry 0% exit 100%; }
+  @keyframes par1 { from { transform: translateY(50px); } to { transform: translateY(-50px); } }
+  @keyframes par2 { from { transform: translateY(90px); } to { transform: translateY(-90px); } }
+  .flow .steps { position: relative; display: grid; gap: 16px; max-width: 760px; margin: 0 auto; }
+  .flow .step { padding: 26px 30px; display: flex; gap: 24px; align-items: flex-start; }
+  .flow .step b { font-size: 13px; color: var(--v2); letter-spacing: .16em; padding-top: 5px; }
+  .flow .step p { margin: 6px 0 0; color: var(--dim); font-size: 15px; }
+  .flow .step:nth-child(2) { margin-left: 40px; }
+  .flow .step:nth-child(3) { margin-left: 80px; }
+  .flow .step:nth-child(4) { margin-left: 120px; }
+
+  .plans { padding: 0 0 120px; }
+  .plans .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 40px; perspective: 1200px; }
+  .plans .p { padding: 34px 30px 32px; display: flex; flex-direction: column; }
+  .plans .p .price { font-size: 38px; font-weight: 600; letter-spacing: -.04em; margin: 14px 0 4px; }
+  .plans .p ul { list-style: none; margin: 20px 0 26px; padding: 0; color: var(--dim); font-size: 15px; }
+  .plans .p li { padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+  .plans .p .btn { margin-top: auto; justify-content: center; }
+
+  .faq { padding: 0 0 120px; }
+  .faq .box { padding: 10px 30px; }
+  .faq details { border-bottom: 1px solid rgba(255,255,255,.1); }
+  .faq details:last-child { border-bottom: 0; }
+  .faq summary { list-style: none; cursor: pointer; padding: 24px 0; display: flex; gap: 18px; align-items: center; font-size: 19px; font-weight: 400; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary i { margin-left: auto; font-style: normal; color: var(--v2); font-size: 24px; transition: transform .5s var(--ease); }
+  .faq details[open] summary i { transform: rotate(45deg); }
+  .faq .body { padding: 0 0 24px; color: var(--dim); font-size: 15.5px; max-width: 64ch; }
+
+  .book { padding: 0 0 130px; }
+  .book .box { padding: 46px 44px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  .book label { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); margin-bottom: 8px; }
+  .book input, .book select {
+    width: 100%; font-family: inherit; font-size: 16px; color: var(--ink); background: rgba(255,255,255,.05);
+    border: 1px solid var(--edge); border-radius: 14px; padding: 14px 16px;
+    transition: border-color .4s var(--ease), box-shadow .4s var(--ease);
+  }
+  .book input:focus, .book select:focus { outline: none; border-color: var(--v2); box-shadow: 0 0 0 4px rgba(34,211,238,.18); }
+  .book select option { color: #0A0D18; }
+  .book .field { margin-bottom: 16px; }
+  .book .status { min-height: 22px; font-size: 14px; color: var(--v2); }
+  .book a { color: var(--ink); }
+
+  footer { padding: 40px 0 60px; color: var(--dim); font-size: 14px; }
+  footer .in { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; border-top: 1px solid rgba(255,255,255,.1); padding-top: 26px; }
+
+  @media (max-width: 960px) {
+    .wrap { padding: 0 20px; }
+    .hero .panelrow, .book .box { grid-template-columns: 1fr; }
+    .hero .p-side { margin-top: 0; }
+    .deck, .plans .row { grid-template-columns: 1fr; }
+    .flow .step:nth-child(n) { margin-left: 0; }
+    header nav { display: none; }
+    canvas.dust { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .js .rv { opacity: 1; transform: none; filter: none; }
+  }
+  @media print { .bgfx, canvas.dust, .grain, header { display: none; } body { background: #fff; color: #000; } }
+</style>
+</head>
+<body>
+
+<div class="bgfx" aria-hidden="true">
+  <span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span>
+</div>
+<canvas class="dust" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<header>
+  <div class="in glass">
+    <span class="brand">[Имя Фамилия]</span>
+    <nav><a href="#cards">Запросы</a><a href="#flow">Как проходит</a><a href="#plans">Цены</a><a href="#faq">Вопросы</a></nav>
+    <a class="btn" href="#book">Записаться <i>↗</i></a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <p class="caps rv">психолог · [город] · очно и онлайн</p>
+    <h1 class="rv" style="--i:1">Тихое место<br><b>для громких</b> <em class="s">мыслей</em></h1>
+    <div class="panelrow">
+      <div class="glass p-main rv" style="--i:2">
+        <p class="lead">Подводку пишет сам психолог: как он работает и с чем к нему приходят.
+           Пока текста нет — здесь плейсхолдер, а не выдуманная фраза.</p>
+        <div class="acts">
+          <a class="btn" href="#book">Записаться на встречу <i>↗</i></a>
+          <a class="btn ghost" href="#flow">Как проходит</a>
+        </div>
+      </div>
+      <div class="glass p-side rv" style="--i:3">
+        <p class="caps">коротко</p>
+        <div class="stat">
+          <div><b>[N]</b><span>лет практики</span></div>
+          <div><b>[N]</b><span>часов супервизии</span></div>
+        </div>
+        <div class="stat" style="margin-top:18px">
+          <div><b>[метод]</b><span>подход в работе</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cards" id="cards">
+  <div class="wrap">
+    <p class="caps rv">запросы</p>
+    <h2 class="rv" style="--i:1">С чем ко мне приходят</h2>
+    <p class="lead rv" style="--i:2">Наведи мышь на карточку — она поворачивается в пространстве
+       вслед за курсором.</p>
+    <div class="deck">
+      <div class="glass tilt rv" style="--i:0"><div class="lift"><div class="num">01</div><h3>[Запрос первый]</h3><p>[как это звучит у человека, который приходит]</p></div></div>
+      <div class="glass tilt rv" style="--i:1"><div class="lift"><div class="num">02</div><h3>[Запрос второй]</h3><p>[как это звучит у человека, который приходит]</p></div></div>
+      <div class="glass tilt rv" style="--i:2"><div class="lift"><div class="num">03</div><h3>[Запрос третий]</h3><p>[как это звучит у человека, который приходит]</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <p class="caps rv">как проходит</p>
+    <h2 class="rv" style="--i:1">Четыре шага, уходящих вглубь</h2>
+    <div class="scene">
+      <span class="layer l1" aria-hidden="true"></span>
+      <span class="layer l2" aria-hidden="true"></span>
+      <div class="steps">
+        <div class="glass step rv" style="--i:0"><b>01</b><div><h3>Заявка</h3><p>Вы оставляете контакт. В ответ приходит свободное время.</p></div></div>
+        <div class="glass step rv" style="--i:1"><b>02</b><div><h3>Первая встреча</h3><p>[что происходит на первой встрече — заполняет психолог]</p></div></div>
+        <div class="glass step rv" style="--i:2"><b>03</b><div><h3>Регулярная работа</h3><p>[частота и формат встреч — заполняет психолог]</p></div></div>
+        <div class="glass step rv" style="--i:3"><b>04</b><div><h3>Завершение</h3><p>[как заканчивается работа — заполняет психолог]</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plans" id="plans">
+  <div class="wrap">
+    <p class="caps rv">форматы</p>
+    <h2 class="rv" style="--i:1">Встречи и стоимость</h2>
+    <div class="row">
+      <div class="glass p tilt rv" style="--i:0"><div class="lift"><h3>Онлайн</h3><div class="price">[цена]</div><span class="caps">встреча [N] минут</span><ul><li>[что входит]</li><li>[что входит]</li><li>[что входит]</li></ul></div><a class="btn ghost" href="#book">Записаться</a></div>
+      <div class="glass p tilt rv" style="--i:1"><div class="lift"><h3>Очно</h3><div class="price">[цена]</div><span class="caps">[адрес кабинета]</span><ul><li>[что входит]</li><li>[что входит]</li><li>[что входит]</li></ul></div><a class="btn ghost" href="#book">Записаться</a></div>
+      <div class="glass p tilt rv" style="--i:2"><div class="lift"><h3>Пара</h3><div class="price">[цена]</div><span class="caps">встреча [N] минут</span><ul><li>[что входит]</li><li>[что входит]</li><li>[что входит]</li></ul></div><a class="btn ghost" href="#book">Записаться</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap" style="max-width:900px">
+    <p class="caps rv">вопросы</p>
+    <h2 class="rv" style="--i:1">Что обычно спрашивают</h2>
+    <div class="glass box rv" style="--i:2">
+      <details open><summary>Сколько длится встреча? <i>+</i></summary><div class="body">[ответ психолога]</div></details>
+      <details><summary>Как понять, что подходит именно этот специалист? <i>+</i></summary><div class="body">[ответ психолога]</div></details>
+      <details><summary>Что если я не смогу прийти? <i>+</i></summary><div class="body">[правила переноса — заполняет психолог]</div></details>
+      <details><summary>Всё сказанное останется между нами? <i>+</i></summary><div class="body">[ответ о конфиденциальности и её границах]</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="glass box rv">
+      <div>
+        <p class="caps">запись</p>
+        <h2>Договоримся о времени</h2>
+        <p class="lead">Ответ приходит в течение [срок]. Нужны только имя и способ связи.</p>
+        <form id="form">
+          <div class="field"><label for="nm">Как к вам обращаться</label><input id="nm" type="text" placeholder="[имя]" required></div>
+          <div class="field"><label for="ct">Телефон или почта</label><input id="ct" type="text" placeholder="[способ связи]" required></div>
+          <div class="field"><label for="fm">Формат</label><select id="fm"><option>Онлайн</option><option>Очно</option><option>Пока не решил</option></select></div>
+          <p class="status" id="status" role="status"></p>
+          <button class="btn" type="submit">Отправить <i>↗</i></button>
+        </form>
+      </div>
+      <aside>
+        <p class="caps">контакты</p>
+        <p><a href="tel:">[телефон]</a></p>
+        <p><a href="mailto:">[почта]</a></p>
+        <p style="color:var(--dim)">[мессенджер]</p>
+        <p class="caps" style="margin-top:26px">кабинет</p>
+        <p style="color:var(--dim)">[город], [адрес]<br>[как найти]</p>
+        <p class="caps" style="margin-top:26px">часы</p>
+        <p style="color:var(--dim)">[дни и время приёма]</p>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap in">
+    <span>[Имя Фамилия] — психолог, [город]</span>
+    <span>[год] · [согласие на обработку данных]</span>
+  </div>
+</footer>
+
+<script>
+  document.documentElement.classList.add('js');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  const io = new IntersectionObserver((es, o) => es.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add('is-in'); o.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('.rv').forEach((el) => io.observe(el));
+
+  if (fine && !still) {
+    document.querySelectorAll('.tilt').forEach((c) => {
+      c.addEventListener('pointermove', (e) => {
+        const r = c.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width - .5;
+        const py = (e.clientY - r.top) / r.height - .5;
+        c.style.setProperty('--ry', (px * 14).toFixed(2) + 'deg');
+        c.style.setProperty('--rx', (-py * 12).toFixed(2) + 'deg');
+      });
+      c.addEventListener('pointerleave', () => {
+        c.style.setProperty('--ry', '0deg'); c.style.setProperty('--rx', '0deg');
+      });
+    });
+    document.querySelectorAll('.btn').forEach((b) => {
+      const zone = b.closest('section, header') || document.body;
+      zone.addEventListener('pointermove', (e) => {
+        const r = b.getBoundingClientRect();
+        const dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
+        const near = Math.hypot(dx, dy) < 170;
+        b.style.setProperty('--dx', (near ? dx * .22 : 0) + 'px');
+        b.style.setProperty('--dy', (near ? dy * .22 : 0) + 'px');
+      });
+      zone.addEventListener('pointerleave', () => { b.style.setProperty('--dx', '0px'); b.style.setProperty('--dy', '0px'); });
+    });
+  }
+
+  const cv = document.querySelector('canvas.dust');
+  if (cv && !still && fine) {
+    const ctx = cv.getContext('2d');
+    const dpr = Math.min(devicePixelRatio || 1, 2);
+    let w = 0, h = 0, pts = [], raf = 0;
+    const size = () => {
+      w = innerWidth; h = innerHeight;
+      cv.width = w * dpr; cv.height = h * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      pts = Array.from({ length: Math.min(90, Math.round(w * h / 24000)) }, () => ({
+        x: Math.random() * w, y: Math.random() * h, z: Math.random() * .8 + .2,
+        vx: (Math.random() - .5) * .18, vy: (Math.random() - .5) * .18
+      }));
+    };
+    const frame = () => {
+      ctx.clearRect(0, 0, w, h);
+      for (const p of pts) {
+        p.x += p.vx * p.z; p.y += p.vy * p.z;
+        if (p.x < 0) p.x = w; if (p.x > w) p.x = 0;
+        if (p.y < 0) p.y = h; if (p.y > h) p.y = 0;
+        ctx.fillStyle = `rgba(220,228,255,${.10 + p.z * .28})`;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.z * 1.9, 0, Math.PI * 2); ctx.fill();
+      }
+      raf = requestAnimationFrame(frame);
+    };
+    addEventListener('resize', size, { passive: true });
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) cancelAnimationFrame(raf); else raf = requestAnimationFrame(frame);
+    });
+    size(); raf = requestAnimationFrame(frame);
+  }
+
+  const form = document.getElementById('form');
+  const status = document.getElementById('status');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const nm = document.getElementById('nm'), ct = document.getElementById('ct');
+    if (!nm.value.trim() || !ct.value.trim()) {
+      status.textContent = 'Заполните имя и способ связи.';
+      (nm.value.trim() ? ct : nm).focus(); return;
+    }
+    status.textContent = 'Отправляем…';
+    setTimeout(() => { status.textContent = 'Заявка ушла. Отправка ещё не подключена — это демонстрация формы.'; }, 700);
+  });
+</script>
+</body>
+</html>

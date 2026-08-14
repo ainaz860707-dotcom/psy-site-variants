@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Имя Фамилия] — психолог, [город] · вариант 3</title>
+<meta name="description" content="Частная практика психолога в городе [город]. Очные и онлайн-встречи.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=Jost:wght@300;400;500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"[Имя Фамилия] — психолог","areaServed":"[город]","telephone":"[телефон]","address":{"@type":"PostalAddress","addressLocality":"[город]","streetAddress":"[адрес]"}}
+</script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  :root {
+    --navy: #09273B; --cream: #F7F4EF; --sand: #EFE3D2; --gold: #E0B15C;
+    --ink: #0B1F2E; --mute: #6C7B86;
+    --ease: cubic-bezier(.23,1,.32,1); --dur: .7s;
+    --arch: 999px 999px 0 0;
+  }
+  body::after {
+    content: ''; position: fixed; inset: 0; z-index: 60; pointer-events: none; opacity: .42;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+    mix-blend-mode: multiply;
+  }
+  body {
+    margin: 0; color: var(--ink);
+    background:
+      radial-gradient(980px 640px at 88% -8%, rgba(224,177,92,.20), transparent 62%),
+      radial-gradient(760px 560px at -6% 44%, rgba(9,39,59,.07), transparent 60%),
+      var(--cream);
+    font-family: 'Jost', system-ui, sans-serif; font-weight: 300; font-size: 18px; line-height: 1.65;
+  }
+  img { display: block; max-width: 100%; }
+  h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 300; letter-spacing: -.015em; }
+  h2 { font-size: clamp(32px, 4.6vw, 64px); line-height: 1.06; margin: 0 0 20px; }
+  h3 { font-size: 24px; margin: 0 0 8px; font-weight: 600; }
+  p { margin: 0 0 18px; }
+  em.it { font-style: italic; }
+  .wrap { max-width: 1220px; margin: 0 auto; padding: 0 48px; }
+  .hand { font-family: 'Caveat', cursive; font-weight: 600; color: var(--gold); font-size: clamp(26px, 3vw, 40px); line-height: 1; }
+  .caps { font-size: 12px; letter-spacing: .26em; text-transform: uppercase; color: var(--mute); font-weight: 400; }
+  .lead { font-size: 19px; color: #37505F; max-width: 52ch; }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 12px; cursor: pointer; font-family: 'Jost', sans-serif;
+    font-size: 16px; font-weight: 400; letter-spacing: .04em; text-decoration: none;
+    background: var(--navy); color: var(--cream); border: 1px solid var(--navy);
+    border-radius: 999px; padding: 17px 34px;
+    transition: background var(--dur) var(--ease), color var(--dur) var(--ease), transform var(--dur) var(--ease);
+  }
+  .btn:hover { transform: translateY(-3px); background: #0D3550; }
+  .btn.line { background: transparent; color: var(--navy); }
+  .btn.line:hover { background: var(--navy); color: var(--cream); }
+
+  .js .rv { opacity: 0; transform: translateY(24px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: calc(var(--i,0) * 90ms); }
+  .js .rv.is-in { opacity: 1; transform: none; }
+
+  header { position: sticky; top: 0; z-index: 40; background: rgba(247,244,239,.92); backdrop-filter: blur(8px); }
+  header .in { display: flex; align-items: center; gap: 30px; padding: 18px 48px; }
+  header .brand { font-family: 'Fraunces', serif; font-size: 20px; font-weight: 600; }
+  header nav { margin-left: auto; display: flex; gap: 28px; }
+  header nav a { color: var(--ink); text-decoration: none; font-size: 15px; }
+  header nav a:hover { color: var(--gold); }
+  header .btn { padding: 12px 24px; font-size: 15px; }
+
+  .hero { padding: 40px 0 90px; position: relative; overflow: clip; }
+  .hero .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+  .hero h1 { font-size: clamp(40px, 5.6vw, 78px); line-height: 1.02; margin: 14px 0 22px; }
+  .hero h1 em { font-style: italic; color: var(--navy); }
+  .hero .acts { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
+  .archframe { position: relative; }
+  .archframe .arch {
+    border-radius: var(--arch); overflow: hidden; background: var(--sand);
+    aspect-ratio: 4/4.4;
+  }
+  .archframe .arch img {
+    width: 100%; height: 100%; object-fit: cover;
+    animation: slowzoom linear both; animation-timeline: view(); animation-range: entry 0% exit 100%;
+  }
+  @keyframes slowzoom { from { transform: scale(1.16); } to { transform: scale(1.02); } }
+  .archframe .leaf { position: absolute; right: -26px; bottom: -18px; width: 128px; color: var(--gold); }
+  .archframe .leaf svg { width: 100%; height: auto; }
+  .archframe .leaf path { stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round;
+    stroke-dasharray: 240; stroke-dashoffset: 240; animation: draw 2.6s var(--ease) .5s forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+
+  .ribbon { background: var(--navy); color: var(--cream); padding: 20px 0; overflow: clip; }
+  .ribbon div { display: flex; gap: 44px; width: max-content; animation: slide 32s linear infinite; align-items: center; }
+  .ribbon span { font-family: 'Caveat', cursive; font-size: 28px; color: var(--sand); }
+  .ribbon i { font-style: normal; color: var(--gold); }
+  @keyframes slide { to { transform: translateX(-50%); } }
+
+  .topics { padding: 100px 0; }
+  .topics .head { text-align: center; max-width: 720px; margin: 0 auto 56px; }
+  .topics .head .lead { margin-inline: auto; }
+  .topics .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+  .topics .card {
+    background: #fff; border-radius: 200px 200px 26px 26px; padding: 56px 32px 36px; text-align: center;
+    border: 1px solid #E7E0D5;
+    transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
+  }
+  .topics .card:hover { transform: translateY(-8px); box-shadow: 0 26px 60px rgba(9,39,59,.10); }
+  .topics .card .ic {
+    width: 72px; height: 72px; margin: 0 auto 22px; border-radius: 50%; background: var(--sand);
+    display: grid; place-items: center; color: var(--navy); font-family: 'Fraunces', serif; font-size: 24px;
+  }
+  .topics .card p { margin: 0; font-size: 16px; color: var(--mute); }
+
+  .flow { background: var(--navy); color: var(--cream); padding: 104px 0; }
+  .flow h2 { color: var(--cream); }
+  .flow .lead { color: rgba(247,244,239,.72); }
+  .flow .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 52px; }
+  .flow .step { border-top: 1px solid rgba(224,177,92,.4); padding-top: 22px; }
+  .flow .step b { font-family: 'Caveat', cursive; font-size: 30px; color: var(--gold); display: block; margin-bottom: 8px; }
+  .flow .step h3 { color: var(--cream); font-weight: 300; font-size: 22px; }
+  .flow .step p { font-size: 15.5px; color: rgba(247,244,239,.68); margin: 0; }
+
+  .gallery { padding: 100px 0 90px; }
+  .gallery .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; align-items: end; }
+  .gallery figure { margin: 0; }
+  .gallery .arch { border-radius: var(--arch); overflow: hidden; background: var(--sand); }
+  .gallery .arch img { width: 100%; aspect-ratio: 3/4; object-fit: cover; transition: transform 1.2s var(--ease); }
+  .gallery figure:hover .arch img { transform: scale(1.06); }
+  .gallery figure:nth-child(2) .arch { aspect-ratio: auto; }
+  .gallery figure:nth-child(2) .arch img { aspect-ratio: 3/3.4; }
+  .gallery figcaption { margin-top: 14px; text-align: center; }
+
+  .quote { padding: 90px 0 100px; text-align: center; background: var(--sand); }
+  .quote blockquote {
+    margin: 0 auto; max-width: 22ch; font-family: 'Fraunces', serif; font-style: italic; font-weight: 300;
+    font-size: clamp(28px, 4.4vw, 58px); line-height: 1.12;
+  }
+  .quote .hand { margin-bottom: 18px; }
+
+  .about { padding: 100px 0; }
+  .about .grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 64px; align-items: center; }
+  .about .archframe .arch { aspect-ratio: 4/5; }
+  .about .note {
+    margin-top: 16px; font-size: 14px; color: var(--mute); border-left: 2px solid var(--gold); padding-left: 14px;
+  }
+  .about dl { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 36px; margin: 30px 0 0; }
+  .about dt { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--mute); margin-bottom: 6px; }
+  .about dd { margin: 0; font-family: 'Fraunces', serif; font-size: 21px; }
+
+  .plans { padding: 100px 0; }
+  .plans .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 46px; }
+  .plans .p {
+    border: 1px solid #E7E0D5; border-radius: 34px; background: #fff; padding: 36px 32px 34px;
+    display: flex; flex-direction: column; transition: border-color var(--dur) var(--ease), transform var(--dur) var(--ease);
+  }
+  .plans .p:hover { border-color: var(--gold); transform: translateY(-6px); }
+  .plans .p .price { font-family: 'Fraunces', serif; font-size: 42px; line-height: 1; margin: 16px 0 4px; }
+  .plans .p ul { list-style: none; padding: 0; margin: 22px 0 28px; font-size: 16px; color: var(--mute); }
+  .plans .p li { padding: 9px 0; border-bottom: 1px dashed #E7E0D5; }
+  .plans .p .btn { margin-top: auto; justify-content: center; }
+
+  .faq { padding: 96px 0; background: var(--sand); }
+  .faq details { border-bottom: 1px solid rgba(9,39,59,.14); }
+  .faq details:first-of-type { border-top: 1px solid rgba(9,39,59,.14); }
+  .faq summary { list-style: none; cursor: pointer; padding: 26px 0; display: flex; gap: 20px; align-items: center;
+    font-family: 'Fraunces', serif; font-size: clamp(20px, 2.2vw, 28px); font-weight: 300; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary i { margin-left: auto; font-style: normal; color: var(--gold); font-size: 26px; transition: transform var(--dur) var(--ease); }
+  .faq details[open] summary i { transform: rotate(45deg); }
+  .faq .body { padding: 0 0 26px; max-width: 64ch; color: #3B5464; }
+
+  .book { background: var(--navy); color: var(--cream); padding: 104px 0 110px; }
+  .book h2 { color: var(--cream); }
+  .book .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+  .book form { display: grid; gap: 18px; }
+  .book label { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: rgba(247,244,239,.6); margin-bottom: 8px; }
+  .book input, .book textarea, .book select {
+    width: 100%; font-family: inherit; font-size: 16px; color: var(--cream); background: transparent;
+    border: 0; border-bottom: 1px solid rgba(224,177,92,.45); padding: 12px 0;
+    transition: border-color var(--dur) var(--ease);
+  }
+  .book input:focus, .book textarea:focus, .book select:focus { outline: none; border-bottom-color: var(--gold); }
+  .book select option { color: #0B1F2E; }
+  .book .btn { background: var(--gold); border-color: var(--gold); color: var(--navy); justify-self: start; }
+  .book .btn:hover { background: #EBC177; }
+  .book .status { min-height: 22px; font-size: 15px; color: var(--gold); }
+  .book .contacts p { color: rgba(247,244,239,.78); }
+  .book .contacts a { color: var(--cream); text-decoration: none; border-bottom: 1px solid var(--gold); }
+
+  footer { background: var(--navy); color: rgba(247,244,239,.55); padding: 34px 0 46px; font-size: 14px; }
+  footer .in { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; border-top: 1px solid rgba(247,244,239,.12); padding-top: 26px; }
+
+  @media (max-width: 960px) {
+    .wrap, header .in { padding-left: 20px; padding-right: 20px; }
+    .hero .grid, .about .grid, .book .grid { grid-template-columns: 1fr; gap: 34px; }
+    .topics .grid, .plans .grid, .gallery .row { grid-template-columns: 1fr; }
+    .flow .grid { grid-template-columns: 1fr 1fr; }
+    header nav { display: none; }
+    .archframe .leaf { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .js .rv { opacity: 1; transform: none; }
+    .archframe .leaf path { stroke-dashoffset: 0; }
+  }
+  @media print { header, .ribbon { display: none; } body { background: #fff; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="in">
+    <span class="brand">[Имя Фамилия]</span>
+    <nav>
+      <a href="#topics">Запросы</a><a href="#flow">Как проходит</a>
+      <a href="#about">Обо мне</a><a href="#plans">Цены</a><a href="#faq">Вопросы</a>
+    </nav>
+    <a class="btn" href="#book">Записаться</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="hand rv">Здравствуйте</p>
+        <h1 class="rv" style="--i:1">Место, где можно<br><em>говорить медленно</em></h1>
+        <p class="lead rv" style="--i:2">Подводку пишет сам психолог: как он работает и с чем к нему
+           приходят. Пока текста нет — здесь плейсхолдер, а не выдуманная фраза.</p>
+        <div class="acts rv" style="--i:3">
+          <a class="btn" href="#book">Записаться на встречу</a>
+          <a class="btn line" href="#flow">Как проходит</a>
+        </div>
+      </div>
+      <div class="archframe rv" style="--i:2">
+        <div class="arch">
+          <img src="https://live.staticflickr.com/65535/54437680366_273baa3447_b.jpg" alt="Светлое спокойное помещение" width="1024" height="683" loading="eager" decoding="async" fetchpriority="high">
+        </div>
+        <span class="leaf" aria-hidden="true">
+          <svg viewBox="0 0 120 140"><path d="M60 138C60 96 60 54 60 12"/><path d="M60 44C44 40 34 28 32 12c16 2 26 12 28 32z"/><path d="M60 74c16-4 26-16 28-32-16 2-26 12-28 32z"/><path d="M60 104c-16-4-26-16-28-32 16 2 26 12 28 32z"/></svg>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true">
+  <div>
+    <span>тревога</span><i>·</i><span>отношения</span><i>·</i><span>выгорание</span><i>·</i><span>самооценка</span><i>·</i><span>потеря</span><i>·</i><span>границы</span><i>·</i>
+    <span>тревога</span><i>·</i><span>отношения</span><i>·</i><span>выгорание</span><i>·</i><span>самооценка</span><i>·</i><span>потеря</span><i>·</i><span>границы</span><i>·</i>
+  </div>
+</div>
+
+<section class="topics" id="topics">
+  <div class="wrap">
+    <div class="head">
+      <p class="caps rv">Запросы</p>
+      <h2 class="rv" style="--i:1">С чем ко мне приходят</h2>
+      <p class="lead rv" style="--i:2">Список заполняет психолог из своей практики. Каждая карточка —
+         слот под настоящую формулировку.</p>
+    </div>
+    <div class="grid">
+      <div class="card rv" style="--i:0"><div class="ic">01</div><h3>[Запрос первый]</h3><p>[как это звучит у человека, который приходит]</p></div>
+      <div class="card rv" style="--i:1"><div class="ic">02</div><h3>[Запрос второй]</h3><p>[как это звучит у человека, который приходит]</p></div>
+      <div class="card rv" style="--i:2"><div class="ic">03</div><h3>[Запрос третий]</h3><p>[как это звучит у человека, который приходит]</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <p class="caps" style="color:rgba(247,244,239,.5)">Как проходит</p>
+    <h2>Четыре шага и ни одного сюрприза</h2>
+    <p class="lead">Что происходит после того, как вы написали, — по шагам.</p>
+    <div class="grid">
+      <div class="step"><b>шаг 01</b><h3>Заявка</h3><p>Вы оставляете контакт. В ответ приходит свободное время.</p></div>
+      <div class="step"><b>шаг 02</b><h3>Первая встреча</h3><p>[что происходит на первой встрече — заполняет психолог]</p></div>
+      <div class="step"><b>шаг 03</b><h3>Регулярно</h3><p>[частота и формат встреч — заполняет психолог]</p></div>
+      <div class="step"><b>шаг 04</b><h3>Завершение</h3><p>[как заканчивается работа — заполняет психолог]</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery">
+  <div class="wrap">
+    <div class="row">
+      <figure class="rv" style="--i:0">
+        <div class="arch"><img src="https://live.staticflickr.com/8028/7333805158_903ff9de58.jpg" alt="Интерьер с мягким светом" width="1024" height="768" loading="lazy"></div>
+        <figcaption class="caps">[подпись к кадру]</figcaption>
+      </figure>
+      <figure class="rv" style="--i:1">
+        <div class="arch"><img src="https://live.staticflickr.com/5540/29300374824_0bf616c24c_b.jpg" alt="Светлая комната" width="1024" height="683" loading="lazy"></div>
+        <figcaption class="caps">[подпись к кадру]</figcaption>
+      </figure>
+      <figure class="rv" style="--i:2">
+        <div class="arch"><img src="https://live.staticflickr.com/53/131939613_d8912cab81_b.jpg" alt="Дорожка в парке" width="1024" height="768" loading="lazy"></div>
+        <figcaption class="caps">[подпись к кадру]</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="wrap">
+    <p class="hand">своими словами</p>
+    <blockquote>[Фраза, которую психолог считает своей]</blockquote>
+    <p class="caps" style="margin-top:22px">цитата ставится только со слов самого специалиста</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <div class="archframe rv">
+          <div class="arch"><img src="https://live.staticflickr.com/4142/4806400368_f0b2c48824_b.jpg" alt="Полка с книгами" width="1024" height="768" loading="lazy"></div>
+        </div>
+        <p class="note">Здесь стоит ваш портрет. Пока его нет — кадр-заглушка: чужое лицо выдавать
+           за специалиста нельзя.</p>
+      </div>
+      <div>
+        <p class="caps rv">Обо мне</p>
+        <h2 class="rv" style="--i:1">[Имя Фамилия]</h2>
+        <p class="lead rv" style="--i:2">Текст о себе пишет психолог: путь, во что верит в работе,
+           почему выбрал этот подход. Ни одного слова здесь не придумано за него.</p>
+        <dl class="rv" style="--i:3">
+          <div><dt>Образование</dt><dd>[вуз, год]</dd></div>
+          <div><dt>Дополнительное обучение</dt><dd>[программа, год]</dd></div>
+          <div><dt>Подход</dt><dd>[метод]</dd></div>
+          <div><dt>Членство</dt><dd>[ассоциация]</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plans" id="plans">
+  <div class="wrap">
+    <p class="caps rv">Форматы</p>
+    <h2 class="rv" style="--i:1">Встречи и стоимость</h2>
+    <div class="grid">
+      <div class="p rv" style="--i:0">
+        <h3>Онлайн</h3><div class="price">[цена]</div>
+        <span class="caps">встреча [N] минут</span>
+        <ul><li>[что входит]</li><li>[что входит]</li><li>[что входит]</li></ul>
+        <a class="btn line" href="#book">Записаться</a>
+      </div>
+      <div class="p rv" style="--i:1">
+        <h3>Очно</h3><div class="price">[цена]</div>
+        <span class="caps">[адрес кабинета]</span>
+        <ul><li>[что входит]</li><li>[что входит]</li><li>[что входит]</li></ul>
+        <a class="btn line" href="#book">Записаться</a>
+      </div>
+      <div class="p rv" style="--i:2">
+        <h3>Пара</h3><div class="price">[цена]</div>
+        <span class="caps">встреча [N] минут</span>
+        <ul><li>[что входит]</li><li>[что входит]</li><li>[что входит]</li></ul>
+        <a class="btn line" href="#book">Записаться</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap" style="max-width:900px">
+    <p class="caps rv">Вопросы</p>
+    <h2 class="rv" style="--i:1">Что обычно спрашивают</h2>
+    <details open><summary>Сколько длится встреча? <i>+</i></summary><div class="body">[ответ психолога]</div></details>
+    <details><summary>Как понять, что подходит именно этот специалист? <i>+</i></summary><div class="body">[ответ психолога]</div></details>
+    <details><summary>Что если я не смогу прийти? <i>+</i></summary><div class="body">[правила переноса — заполняет психолог]</div></details>
+    <details><summary>Всё сказанное останется между нами? <i>+</i></summary><div class="body">[ответ о конфиденциальности и её границах]</div></details>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="hand">напишите мне</p>
+        <h2>Договоримся о времени</h2>
+        <p class="lead" style="color:rgba(247,244,239,.72)">Ответ приходит в течение [срок].
+           Нужны только имя и способ связи.</p>
+        <form id="form">
+          <div><label for="nm">Как к вам обращаться</label><input id="nm" type="text" placeholder="[имя]" required></div>
+          <div><label for="ct">Телефон или почта</label><input id="ct" type="text" placeholder="[способ связи]" required></div>
+          <div><label for="fm">Формат</label>
+            <select id="fm"><option>Онлайн</option><option>Очно</option><option>Пока не решил</option></select>
+          </div>
+          <p class="status" id="status" role="status"></p>
+          <button class="btn" type="submit">Отправить</button>
+        </form>
+      </div>
+      <aside class="contacts">
+        <p class="caps" style="color:rgba(247,244,239,.5)">Контакты</p>
+        <p><a href="tel:">[телефон]</a></p>
+        <p><a href="mailto:">[почта]</a></p>
+        <p>[мессенджер]</p>
+        <p class="caps" style="color:rgba(247,244,239,.5);margin-top:30px">Кабинет</p>
+        <p>[город], [адрес]<br>[как найти]</p>
+        <p class="caps" style="color:rgba(247,244,239,.5);margin-top:30px">Часы</p>
+        <p>[дни и время приёма]</p>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap in">
+    <span>[Имя Фамилия] — психолог, [город]</span>
+    <span>[год] · [согласие на обработку данных]</span>
+  </div>
+</footer>
+
+<script>
+  document.documentElement.classList.add('js');
+  const io = new IntersectionObserver((es, o) => es.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add('is-in'); o.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('.rv').forEach((el) => io.observe(el));
+
+  const form = document.getElementById('form');
+  const status = document.getElementById('status');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const nm = document.getElementById('nm'), ct = document.getElementById('ct');
+    if (!nm.value.trim() || !ct.value.trim()) {
+      status.textContent = 'Заполните имя и способ связи.';
+      (nm.value.trim() ? ct : nm).focus();
+      return;
+    }
+    status.textContent = 'Отправляем…';
+    setTimeout(() => { status.textContent = 'Заявка ушла. Отправка ещё не подключена — это демонстрация формы.'; }, 700);
+  });
+</script>
+</body>
+</html>

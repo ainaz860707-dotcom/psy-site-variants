@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Психолог — три варианта сайта</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  body{margin:0;background:#0d0f12;color:#e8eaed;font-family:'Inter',system-ui,sans-serif;line-height:1.6}
+  .wrap{max-width:1180px;margin:0 auto;padding:64px 28px 90px}
+  h1{font-size:clamp(30px,4vw,50px);line-height:1.05;letter-spacing:-.03em;margin:0 0 16px}
+  p.sub{color:#b6bcc5;max-width:70ch;margin:0 0 40px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{border:1px solid #262a31;border-radius:16px;background:#12151a;overflow:hidden;display:flex;flex-direction:column}
+  .head{padding:22px 24px 18px;border-bottom:1px solid #262a31}
+  .n{font:600 12px/1 'JetBrains Mono',monospace;color:#7dd3a0;letter-spacing:.1em}
+  .card h2{font-size:21px;margin:10px 0 6px;letter-spacing:-.01em}
+  .card .style{font:400 12px/1.5 'JetBrains Mono',monospace;color:#8b929c}
+  .body{padding:20px 24px 24px;flex:1}
+  .body dt{font:400 10px/1 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#6c737d;margin:14px 0 6px}
+  .body dd{margin:0;font-size:14px;color:#c3c9d1}
+  .sw{display:flex;gap:6px;margin-top:6px}
+  .sw i{width:24px;height:24px;border-radius:4px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+  .open{display:block;text-align:center;padding:16px;background:#1b1f26;color:#e8eaed;text-decoration:none;font-weight:600;border-top:1px solid #262a31}
+  .open:hover{background:#232830;color:#7dd3a0}
+  .note{margin-top:40px;border-left:2px solid #7dd3a0;padding-left:16px;color:#b6bcc5;font-size:14.5px;max-width:80ch}
+  @media(max-width:900px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Психолог — три варианта сайта</h1>
+  <p class="sub">Варианты отличаются не цветом, а конструкцией: чем открывается страница, как устроен
+     путь к записи, чем показывают процесс работы и сколько движения. Факты о бизнесе во всех трёх —
+     плейсхолдеры: клиент ничего о себе не говорил.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="head">
+        <span class="n">ВАРИАНТ 1</span>
+        <h2>Журнальный разворот</h2>
+        <p class="style">Editorial Serif × story</p>
+      </div>
+      <div class="body">
+        <dl>
+          <dt>Чем открывается</dt><dd>Огромный сериф построчно из-под маски, буквица, кадр с медленным наездом</dd>
+          <dt>Как показан процесс</dt><dd>Закреплённая сцена: секция стоит, шаги подсвечиваются, кадр меняется</dd>
+          <dt>Путь к записи</dt><dd>Кнопка ведёт вниз, форма в конце страницы</dd>
+          <dt>Движение</dt><dd>Повествование скроллом: наезды, залипания, каскады, свет за курсором</dd>
+          <dt>Палитра</dt>
+          <dd><span class="sw"><i style="background:#FAF7F2"></i><i style="background:#17150F"></i><i style="background:#B4522E"></i><i style="background:#8C8579"></i></span></dd>
+          <dt>Кому подойдёт</dt><dd>Тому, кто продаёт глубину и разговор, а не расписание</dd>
+        </dl>
+      </div>
+      <a class="open" href="v1-editorial.html">Открыть вариант 1 →</a>
+    </div>
+
+    <div class="card">
+      <div class="head">
+        <span class="n">ВАРИАНТ 2</span>
+        <h2>Сервис записи</h2>
+        <p class="style">Clinical Calm × interface</p>
+      </div>
+      <div class="body">
+        <dl>
+          <dt>Чем открывается</dt><dd>Форма записи прямо на первом экране: выбор времени плитками</dd>
+          <dt>Как показан процесс</dt><dd>Четыре шага горизонтальной лентой с точками на линии</dd>
+          <dt>Путь к записи</dt><dd>Три касания: слот → имя → отправить. На телефоне липкая полоса внизу</dd>
+          <dt>Движение</dt><dd>Минимум: появление блоков, отклик кнопок, фокус полей</dd>
+          <dt>Палитра</dt>
+          <dd><span class="sw"><i style="background:#F7F9FB"></i><i style="background:#0E4749"></i><i style="background:#7FD1AE"></i><i style="background:#536872"></i></span></dd>
+          <dt>Кому подойдёт</dt><dd>Тому, у кого поток и важна скорость записи, а не впечатление</dd>
+        </dl>
+      </div>
+      <a class="open" href="v2-clinical.html">Открыть вариант 2 →</a>
+    </div>
+
+    <div class="card">
+      <div class="head">
+        <span class="n">ВАРИАНТ 3</span>
+        <h2>Арки и рукопись</h2>
+        <p class="style">Navy &amp; Cream × soft motion</p>
+      </div>
+      <div class="body">
+        <dl>
+          <dt>Чем открывается</dt><dd>Рукописное «Здравствуйте», кадр в арке, ботаническая линия, которая прорисовывается</dd>
+          <dt>Как показан процесс</dt><dd>Тёмная синяя полоса на весь экран, шаги подписаны рукописью</dd>
+          <dt>Путь к записи</dt><dd>Кнопка в шапке и тёмный блок записи в конце</dd>
+          <dt>Движение</dt><dd>Мягкое: наезд кадра, прорисовка SVG, каскады, подъём карточек</dd>
+          <dt>Палитра</dt>
+          <dd><span class="sw"><i style="background:#09273B"></i><i style="background:#F7F4EF"></i><i style="background:#EFE3D2"></i><i style="background:#E0B15C"></i></span></dd>
+          <dt>Кому подойдёт</dt><dd>Тому, кто хочет тепла и «бутиковости» без пастельной сладости</dd>
+        </dl>
+      </div>
+      <a class="open" href="v3-arch.html">Открыть вариант 3 →</a>
+    </div>
+  </div>
+
+  <h2 style="font-size:26px;margin:56px 0 8px;letter-spacing:-.02em">Ещё три — с настоящей глубиной</h2>
+  <p class="sub">Первые три держались на типографике и были плоскими по сути. В этих трёх глубина
+     сделана механикой: слои на разной высоте, 3D-поворот от курсора, живой фон под стеклом,
+     объём тенями и рисованная сцена, которая не останавливается.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="head">
+        <span class="n">ВАРИАНТ 4</span>
+        <h2>Глубина и стекло</h2>
+        <p class="style">Aurora + glass + canvas</p>
+      </div>
+      <div class="body">
+        <dl>
+          <dt>Чем глубина</dt><dd>Три размытых пятна плывут под страницей, поверх летит пыль на холсте, панели матового стекла размывают то, что под ними</dd>
+          <dt>Что делает мышь</dt><dd>Карточки поворачиваются в пространстве вслед за курсором, кнопки притягиваются</dd>
+          <dt>Слои</dt><dd>Фон → холст → зерно → стекло → контент внутри стекла на 46px ближе</dd>
+          <dt>Палитра</dt>
+          <dd><span class="sw"><i style="background:#070A12"></i><i style="background:#6D5BFF"></i><i style="background:#22D3EE"></i><i style="background:#FF7AB8"></i></span></dd>
+          <dt>Кому подойдёт</dt><dd>Онлайн-практике, где важно ощущение современности</dd>
+        </dl>
+      </div>
+      <a class="open" href="v4-depth.html">Открыть вариант 4 →</a>
+    </div>
+
+    <div class="card">
+      <div class="head">
+        <span class="n">ВАРИАНТ 5</span>
+        <h2>Пластилин</h2>
+        <p class="style">Claymorphism 3D</p>
+      </div>
+      <div class="body">
+        <dl>
+          <dt>Чем глубина</dt><dd>По четыре тени на каждой форме, кнопки стоят на толстом боку и проваливаются при нажатии</dd>
+          <dt>Что делает мышь</dt><dd>Плитки наклоняются, иконки выходят вперёд на 50px</dd>
+          <dt>Фон</dt><dd>Три пятна меняют форму и плывут — фон живой, а не залитый</dd>
+          <dt>Палитра</dt>
+          <dd><span class="sw"><i style="background:#F4EFFF"></i><i style="background:#6D4BE0"></i><i style="background:#FFC9A8"></i><i style="background:#A8ECD4"></i></span></dd>
+          <dt>Кому подойдёт</dt><dd>Работе с детьми и подростками, мягкой подаче без «медицины»</dd>
+        </dl>
+      </div>
+      <a class="open" href="v5-clay.html">Открыть вариант 5 →</a>
+    </div>
+
+    <div class="card">
+      <div class="head">
+        <span class="n">ВАРИАНТ 6</span>
+        <h2>Ожившая сцена</h2>
+        <p class="style">Motion design · персонаж</p>
+      </div>
+      <div class="body">
+        <dl>
+          <dt>Чем живёт</dt><dd>Нарисованный человек в кресле дышит (3.2s), голова кивает с запозданием 140мс, редко моргает (6.3s), рука с чашкой качается, от чашки поднимается пар четырьмя струйками, листья растения качаются с разными периодами</dd>
+          <dt>Что делает мышь</dt><dd>Наведение на сцену — герой оживает быстрее</dd>
+          <dt>Чем сделано</dt><dd>Инлайновый SVG, каждая часть в своей группе со своим центром вращения. Ни одной картинки, ни одной библиотеки</dd>
+          <dt>Палитра</dt>
+          <dd><span class="sw"><i style="background:#FFF6E9"></i><i style="background:#FF8A3D"></i><i style="background:#34C8A0"></i><i style="background:#7A5CD6"></i></span></dd>
+          <dt>Кому подойдёт</dt><dd>Тому, кто хочет тепла и человечности вместо строгости</dd>
+        </dl>
+      </div>
+      <a class="open" href="v6-character.html">Открыть вариант 6 →</a>
+    </div>
+  </div>
+
+
+  <h2 style="font-size:26px;margin:56px 0 8px;letter-spacing:-.02em">Седьмой — весь на смене кадров · выбран 2026-08-14</h2>
+  <p class="sub">Здесь собраны приёмы из витрины блоков: наезд, перемотка видео скроллом,
+     раскрытие кадра маской, перетекание двух снимков, «до/после» с ручкой, лента со снапом
+     и переход между состояниями через View Transitions.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="head">
+        <span class="n">ВАРИАНТ 7 · ВЫБРАН ВЛАДЕЛЬЦЕМ</span>
+        <h2>Кино</h2>
+        <p class="style">Смена кадров · тёмный, с зерном</p>
+      </div>
+      <div class="body">
+        <dl>
+          <dt>Первый экран</dt><dd>Видео во весь экран, заголовок выезжает из-под маски</dd>
+          <dt>Перемотка</dt><dd>Второе видео идёт за прокруткой: назад — отматывается назад. Работает и на телефоне, файлы лежат локально</dd>
+          <dt>Смена кадров</dt><dd>Закреплённая сцена: кадр раскрывается маской сверху вниз по мере шагов</dd>
+          <dt>Два состояния</dt><dd>Снимки перетекают друг в друга циклом 9с, наведение оставляет второй</dd>
+          <dt>До / после</dt><dd>Ручка тянется мышью и пальцем</dd>
+          <dt>Форматы</dt><dd>Переключение вкладок через View Transitions — снимок перетекает, а не мигает</dd>
+          <dt>Палитра</dt>
+          <dd><span class="sw"><i style="background:#0C0E10"></i><i style="background:#F3F0EA"></i><i style="background:#C89A63"></i><i style="background:#14181C"></i></span></dd>
+        </dl>
+      </div>
+      <a class="open" href="v7-cinema.html">Открыть вариант 7 →</a>
+    </div>
+  </div>
+
+  <h2 style="font-size:26px;margin:56px 0 8px;letter-spacing:-.02em">Восьмой — по референсу IMG_6996</h2>
+  <p class="sub">Механика тёмного стритвир-сайта из ролика, перенесённая в бумажную палитру:
+     закреплённая сцена слева, пять глав справа, движение привязано к позиции скролла —
+     вверх сцена разбирается обратно. Ни одного слова с референса не перенесено.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="head">
+        <span class="n">ВАРИАНТ 8</span>
+        <h2>Главы</h2>
+        <p class="style">Editorial Serif · закреплённая сцена, скролл-скраб</p>
+      </div>
+      <div class="body">
+        <dl>
+          <dt>Первый экран</dt><dd>Сериф построчно из-под маски, буквица, слоты фактов в скобках</dd>
+          <dt>Сцена</dt><dd>Комната рисуется по прогрессу: туман расходится, окно прочерчивается, кресла садятся, связь между ними прорисовывается, проём открывается</dd>
+          <dt>Реверс</dt><dd>Скролл вверх отыгрывает сцену назад — привязка к позиции, а не ко времени</dd>
+          <dt>Главы</dt><dd>Пять вопросов вместо разделов, номер главы подсвечивается на полях</dd>
+          <dt>Чем сделано</dt><dd>SVG + view-timeline на CSS, без библиотек и без единой картинки</dd>
+          <dt>Палитра</dt>
+          <dd><span class="sw"><i style="background:#FAF7F2"></i><i style="background:#17150F"></i><i style="background:#B4522E"></i><i style="background:#8C8579"></i></span></dd>
+        </dl>
+      </div>
+      <a class="open" href="v8-chapters.html">Открыть вариант 8 →</a>
+    </div>
+  </div>
+
+  <h2 style="font-size:26px;margin:56px 0 8px;letter-spacing:-.02em">Десятый — тон референса как есть</h2>
+  <p class="sub">Владелец: «жёстко, космически, как на видео». Тёмная сцена во весь экран, панель
+     главы справа поверх неё, все приёмы ролика подряд: спотлайт, разлёт вещи на детали и сборка,
+     кроссфейд сцен, прорисовка знака, линейка из пяти фигур, реверс при скролле вверх.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="head">
+        <span class="n">ВАРИАНТ 10</span>
+        <h2>Космос</h2>
+        <p class="style">Three.js · 24 000 частиц · скролл-скраб</p>
+      </div>
+      <div class="body">
+        <dl>
+          <dt>Первый экран</dt><dd>Сериф 116px построчно из-под маски, пыль на Canvas 2D летит под страницей</dd>
+          <dt>Сцена</dt><dd>Настоящий 3D: 24 000 частиц перетекают между пятью формами по прокрутке</dd>
+          <dt>Глава I</dt><dd>Туманность без формы</dd>
+          <dt>Глава II</dt><dd>Частицы собираются в сферу</dd>
+          <dt>Глава III</dt><dd>Две сферы и мост между ними</dd>
+          <dt>Глава IV</dt><dd>Геодезический каркас — икосаэдр по рёбрам</dd>
+          <dt>Глава V</dt><dd>Спираль раскрывается вверх</dd>
+          <dt>Кадры под сценой</dt><dd>140 кадров ночного неба, все ключевые, перематываются скроллом</dd>
+          <dt>Запасной путь</dt><dd>Нет WebGL — остаётся рисованная SVG-сцена, текст не меняется</dd>
+          <dt>Кадры</dt><dd>Настоящая секвенция: 140 кадров ночного неба, все ключевые, перематываются скроллом по <code>currentTime</code> — 1.12с на главе I, 5.60с на главе V</dd>
+          <dt>Реверс</dt><dd>Скролл вверх отыгрывает всё назад: кадры, сцены, сборку, прорисовку</dd>
+          <dt>Палитра</dt>
+          <dd><span class="sw"><i style="background:#05070C"></i><i style="background:#DFE5F2"></i><i style="background:#9CC3FF"></i><i style="background:#FF5E4D"></i></span></dd>
+        </dl>
+      </div>
+      <a class="open" href="v10-cosmos.html">Открыть вариант 10 →</a>
+    </div>
+  </div>
+
+  <h2 style="font-size:26px;margin:56px 0 8px;letter-spacing:-.02em">Заполненный тестовый сайт</h2>
+  <p class="sub">Вариант 10 с придуманными данными — решение владельца 2026-08-13, чтобы посмотреть
+     страницу целиком, а не сквозь квадратные скобки. Анна Ветрова — вымышленный персонаж:
+     на странице это сказано прямо, и стоит noindex, чтобы выдуманные цены и телефон никогда
+     не прошли за настоящие. Шаблон с плейсхолдерами остался в варианте 10.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="head">
+        <span class="n">ДЕМО</span>
+        <h2>Анна Ветрова, Казань</h2>
+        <p class="style">Вариант 10, все слоты заполнены</p>
+      </div>
+      <div class="body">
+        <dl>
+          <dt>Что заполнено</dt><dd>Имя, город, стаж, метод, образование, цены, адрес, часы, контакты, тексты пяти глав и четырёх ответов</dd>
+          <dt>Текста для машины</dt><dd>5501 знак против 4060 у шаблона</dd>
+          <dt>Защита</dt><dd>noindex + подпись «персонаж вымышлен» в первом экране, у портрета и в подвале</dd>
+          <dt>Чего нет даже в демо</dt><dd>Отзывов от выдуманных людей, номеров дипломов, реального адреса или телефона</dd>
+        </dl>
+      </div>
+      <a class="open" href="demo-vetrova.html">Открыть демо-сайт →</a>
+    </div>
+  </div>
+
+  <p class="note">Вариант 3 собран после разбора живых сайтов ниши: арочные маски кадров и связка
+     тёмно-синего с кремовым сняты с littleotterhealth.com (радиусы 8rem/10rem/300rem, шкала 10→192px,
+     кривая cubic-bezier(.23,1,.32,1)), рукописный акцент и разрядка капсом — с
+     wholenesscollectivetherapy.com. С референсов взяты только измеримые вещи: кегли, радиусы, кривые,
+     цвета. Ни одного слова, имени и факта.</p>
+</div>
+
+  <h2 style="font-size:26px;margin:56px 0 8px;letter-spacing:-.02em">Девятый — та же механика, другое направление</h2>
+  <p class="sub">Тот же приём референса (закреплённая сцена + скролл-скраб + главы), но направление
+     выбрано владельцем заново: Quiet Structure. Сравнение показывает, что меняет направление,
+     а что остаётся от механики.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="head">
+        <span class="n">ВАРИАНТ 9</span>
+        <h2>Тихий скраб</h2>
+        <p class="style">Quiet Structure · закреплённая сцена, скролл-скраб</p>
+      </div>
+      <div class="body">
+        <dl>
+          <dt>Первый экран</dt><dd>Гротеск Golos Text, пилюля надзаголовка, слоты фактов в скобках справа</dd>
+          <dt>Сцена</dt><dd>Пять кадров одной линии: клубок → нить выходит → узлы названы → ровная волна → разомкнутый круг</dd>
+          <dt>Реверс</dt><dd>Скролл вверх отыгрывает кадры назад: привязка к позиции, а не ко времени</dd>
+          <dt>Главы</dt><dd>Пять глав справа, метки прогресса под текстом</dd>
+          <dt>Чем сделано</dt><dd>Инлайновый SVG + view-timeline на CSS; без библиотек, картинок и видео</dd>
+          <dt>Без скриптов</dt><dd>Сцена и главы разворачиваются в обычный список — ничего не прячется</dd>
+          <dt>Палитра</dt>
+          <dd><span class="sw"><i style="background:#F7F8F9"></i><i style="background:#14171A"></i><i style="background:#4F6B5E"></i><i style="background:#C9CFD4"></i></span></dd>
+        </dl>
+      </div>
+      <a class="open" href="v9-quiet.html">Открыть вариант 9 →</a>
+    </div>
+  </div>
+
+  <h2 style="font-size:26px;margin:56px 0 8px;letter-spacing:-.02em">Десятый — как в ролике со зданием: сцена собирается</h2>
+  <p class="sub">Настоящее 3D в браузере: кабинет собирается по прокрутке — пол, стены, окно, ковёр,
+     два кресла друг напротив друга, торшер, столик, растение. Реальная геометрия, перспектива,
+     мягкие тени и включающийся свет лампы. Не фотография: фотореализм требует съёмки или генератора кадров.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="head">
+        <span class="n">ВАРИАНТ 10</span>
+        <h2>Кабинет собирается</h2>
+        <p class="style">Quiet Structure · Three.js, сборка по скроллу</p>
+      </div>
+      <div class="body">
+        <dl>
+          <dt>Сцена</dt><dd>Десять предметов прилетают на свои места по прогрессу прокрутки</dd>
+          <dt>Свет</dt><dd>Солнце из окна с мягкими тенями; на четвёртой главе включается торшер и свет теплеет</dd>
+          <dt>Камера</dt><dd>Облёт от общего плана к уровню глаз, привязан к позиции скролла</dd>
+          <dt>Материалы</dt><dd>Дерево, ткань, штукатурка и ковёр — процедурные текстуры, рисуются в canvas при загрузке</dd>
+          <dt>Чем сделано</dt><dd>Three.js 0.185 по ESM + RoomEnvironment для отражений; ни одной картинки в файлах</dd>
+          <dt>Без WebGL</dt><dd>Главы остаются текстом, сцена просто не показывается</dd>
+          <dt>Палитра</dt>
+          <dd><span class="sw"><i style="background:#F7F8F9"></i><i style="background:#14171A"></i><i style="background:#4F6B5E"></i><i style="background:#9A7047"></i></span></dd>
+        </dl>
+      </div>
+      <a class="open" href="v10-room3d.html">Открыть вариант 10 →</a>
+    </div>
+  </div>
+
+  <h2 style="font-size:26px;margin:56px 0 8px;letter-spacing:-.02em">Одиннадцатый — по промту из каталога motionsites.ai</h2>
+  <p class="sub">Бесплатный промт <b>Interactive Discovery</b> (там это лендинг про геологию): главный приём —
+     фонарь под курсором, который проявляет второй слой кадра. Приём перенесён на психолога:
+     кадр лежит серым и тёмным, под лучом возвращается цвет. На телефоне луч ходит сам.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="head">
+        <span class="n">ВАРИАНТ 11</span>
+        <h2>Свет под курсором</h2>
+        <p class="style">Editorial Dark · Playfair Display italic + Inter</p>
+      </div>
+      <div class="body">
+        <dl>
+          <dt>Первый экран</dt><dd>Два слоя одного кадра: серый и тёмный внизу, цветной сверху под маской-лучом</dd>
+          <dt>Луч</dt><dd>Радиальная маска в CSS-переменных, курсор догоняется на 0.1 за кадр; без курсора луч плывёт сам</dd>
+          <dt>Карточки</dt><dd>У каждой свой маленький луч под курсором, только там где есть настоящий hover</dd>
+          <dt>Как проходит</dt><dd>Закреплённая сцена: шаг подсвечивается, кадр меняется</dd>
+          <dt>Отличие от промта</dt><dd>Вместо canvas + toDataURL каждый кадр — CSS-маска; второй кадр не нужен, цвет возвращает фильтр</dd>
+          <dt>Палитра</dt>
+          <dd><span class="sw"><i style="background:#0a0b0d"></i><i style="background:#101216"></i><i style="background:#f4efe7"></i><i style="background:#d98a4b"></i></span></dd>
+        </dl>
+      </div>
+      <a class="open" href="v11-spotlight.html">Открыть вариант 11 →</a>
+    </div>
+  </div>
+</body>
+</html>
